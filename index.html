@@ -1,0 +1,1046 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime Land Sea & Mountain View — Phrabaramee-Patong Road, Phuket | Joe Collection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Montserrat:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C9A84C;--gold-bright:#E8C97A;--gold-pale:#F5E8C8;--navy:#08152A;--navy-2:#0E1E38;--navy-3:#162844;--teal:#1A6B6B;--teal-2:#25918E;--slate:#7A93AD;--slate-2:#A0B4C4;--white:#FFFFFF;--green:#3DAB72;--border:rgba(201,168,76,0.18);--surface:rgba(255,255,255,0.03);}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html,body{background:var(--navy);color:var(--white);font-family:'Montserrat',sans-serif;overflow-x:hidden;width:100%;max-width:100vw;}
+.marquee-strip{background:var(--gold);padding:9px 0;overflow:hidden;cursor:default;}
+.marquee-strip:hover .marquee-inner{animation-play-state:paused;}
+.marquee-inner{display:flex;white-space:nowrap;animation:marqueeScroll 42s linear infinite;will-change:transform;}
+@keyframes marqueeScroll{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+@keyframes tickerScrollAnim{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+.marquee-item{font-family:'Montserrat',sans-serif;font-weight:700;font-size:10.5px;letter-spacing:2.5px;color:var(--navy);padding:0 28px;text-transform:uppercase;position:relative;}
+.marquee-item::after{content:'\2756';position:absolute;right:0;top:50%;transform:translateY(-50%);color:rgba(8,21,42,0.4);font-size:8px;}
+.hero{background:radial-gradient(ellipse at 30% 50%,rgba(201,168,76,0.10) 0%,transparent 60%),var(--navy-2);padding:56px 48px 48px;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1540541338537-a36df7bd8cf6?w=1600&q=80') center/cover no-repeat;opacity:0.06;}
+.hero-layout{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;position:relative;z-index:1;max-width:1280px;margin:0 auto;}
+.hero-left{flex:1;min-width:0;}
+.badge-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;}
+.badge{background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.35);border-radius:2px;padding:5px 12px;font-size:8.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);}
+.badge.teal-badge{background:rgba(37,145,142,0.12);border-color:rgba(37,145,142,0.35);color:var(--teal-2);}
+.badge.green-badge{background:rgba(61,171,114,0.12);border-color:rgba(61,171,114,0.35);color:var(--green);}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,5.5vw,58px);font-weight:600;line-height:1.05;color:var(--white);margin-bottom:14px;}
+.hero h1 em{color:var(--gold);font-style:italic;}
+.hero-tagline{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--slate-2);font-weight:500;margin-bottom:8px;}
+.hero-sub{font-size:13px;color:var(--slate);line-height:1.6;max-width:520px;margin-top:12px;}
+.joe-wordmark{text-align:right;flex-shrink:0;}
+.joe-wm-top{font-family:'Montserrat',sans-serif;font-weight:300;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:var(--slate);display:block;margin-bottom:4px;}
+.joe-wm-main{font-family:'Cormorant Garamond',serif;font-size:clamp(17px,2.5vw,24px);font-weight:600;color:var(--gold);letter-spacing:3px;text-transform:uppercase;display:block;}
+.joe-wm-sub{font-family:'Montserrat',sans-serif;font-size:8px;letter-spacing:3px;text-transform:uppercase;color:var(--slate);display:block;margin-top:4px;text-align:right;}
+.price-strip{display:grid;grid-template-columns:repeat(6,1fr);background:rgba(14,30,56,0.85);border:1px solid var(--border);border-radius:3px;overflow:visible;margin-top:40px;position:relative;z-index:1;max-width:1280px;margin-left:auto;margin-right:auto;}
+.price-cell{padding:14px 18px;border-right:1px solid var(--border);position:relative;min-width:0;word-break:break-word;overflow-wrap:break-word;}
+.price-cell:last-child{border-right:none;}
+.price-cell::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:3px 3px 0 0;}
+.pc-label{font-size:8px;letter-spacing:2px;text-transform:uppercase;color:var(--slate);margin-bottom:5px;font-weight:600;display:block;}
+.pc-value{font-size:clamp(13px,2vw,18px);font-weight:700;color:var(--white);}
+.pc-value.gold{color:var(--gold);}.pc-value.green{color:var(--green);}
+.ticker-strip{background:rgba(6,12,24,0.97);border-bottom:1px solid var(--border);padding:10px 0;overflow:hidden;position:relative;}
+.ticker-strip::after{content:'';position:absolute;right:0;top:0;bottom:0;width:120px;background:linear-gradient(to right,transparent,rgba(6,12,24,0.97));pointer-events:none;z-index:2;}
+.live-badge{display:inline-flex;align-items:center;gap:5px;background:var(--gold);color:var(--navy);font-size:8px;font-weight:800;letter-spacing:2px;padding:5px 10px;position:absolute;left:0;top:0;bottom:0;z-index:3;text-transform:uppercase;}
+.live-dot{width:5px;height:5px;background:var(--navy);border-radius:50%;animation:blink 1.2s ease-in-out infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+.ticker-track{margin-left:90px;overflow:hidden;}
+.ticker-inner{display:flex;white-space:nowrap;animation:tickerScrollAnim 55s linear infinite;will-change:transform;}
+.ticker-strip:hover .ticker-inner{animation-play-state:paused;}
+@keyframes tickerScroll{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+.t-item{padding:0 20px;font-size:11px;font-weight:500;color:var(--slate-2);border-right:1px solid rgba(201,168,76,0.12);white-space:nowrap;}
+.t-item span.gold{color:var(--gold);font-weight:700;}.t-item span.green{color:var(--green);font-weight:700;}
+.t-item span.teal{color:var(--teal-2);font-weight:700;}.t-item span.white{color:var(--white);font-weight:700;}
+.container{max-width:1280px;margin:0 auto;padding:0 40px;}
+.section{padding:64px 0;border-bottom:1px solid rgba(201,168,76,0.06);}
+.section:last-of-type{border-bottom:none;}
+.section-header{display:flex;align-items:center;gap:14px;margin-bottom:36px;flex-wrap:wrap;}
+.sh-num{font-family:'Cormorant Garamond',serif;font-size:12px;color:var(--slate);font-style:italic;flex-shrink:0;}
+.sh-title{font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:4px;color:var(--gold);text-transform:uppercase;white-space:nowrap;flex-shrink:0;}
+.sh-line{flex:1;min-width:20px;height:1px;background:linear-gradient(90deg,var(--border),transparent);}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:3px;padding:24px;position:relative;overflow:visible;min-width:0;word-break:break-word;overflow-wrap:break-word;}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:3px 3px 0 0;}
+.card.teal::before{background:linear-gradient(90deg,var(--teal-2),transparent);}
+.card.green::before{background:linear-gradient(90deg,var(--green),transparent);}
+.card.gold-border{border:1px solid rgba(201,168,76,0.55);box-shadow:0 0 24px rgba(201,168,76,0.08);}
+.scenario-card{background:var(--surface);border:1px solid var(--border);border-radius:3px;padding:22px;position:relative;overflow:visible;min-width:0;word-break:break-word;overflow-wrap:break-word;}
+.scenario-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:3px 3px 0 0;}
+.review-card{background:var(--surface);border:1px solid var(--border);border-radius:3px;padding:20px;position:relative;overflow:visible;min-width:0;word-break:break-word;overflow-wrap:break-word;}
+.review-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:3px 3px 0 0;}
+.deal-box{background:linear-gradient(135deg,var(--navy-2),var(--navy-3));border:1px solid var(--border);border-radius:3px;padding:56px 48px;text-align:center;position:relative;overflow:visible;min-width:0;word-break:break-word;overflow-wrap:break-word;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px;}.two-col>*{min-width:0;}
+.three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;}.three-col>*{min-width:0;}
+.four-col{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}.four-col>*{min-width:0;}
+.scenario-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}.scenario-grid>*{min-width:0;}
+.market-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;}.market-grid>*{min-width:0;}
+.repcost-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;}.repcost-grid>*{min-width:0;}
+.exit-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;}.exit-grid>*{min-width:0;}
+.sentiment-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;}.sentiment-grid>*{min-width:0;}
+.fact-chip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:16px;}.fact-chip-grid>*{min-width:0;}
+.kpi-ribbon{display:grid;grid-template-columns:repeat(8,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:3px;overflow:visible;}
+.kpi-cell{background:var(--navy-2);padding:20px 20px 16px;transition:background 0.2s;position:relative;min-width:0;word-break:break-word;overflow-wrap:break-word;}
+.kpi-cell:hover{background:var(--navy-3);}
+.kpi-cell::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:3px 3px 0 0;}
+.kpi-label{font-size:8px;letter-spacing:2.5px;text-transform:uppercase;color:var(--slate);font-weight:600;margin-bottom:8px;display:block;}
+.kpi-value{font-family:'Cormorant Garamond',serif;font-size:clamp(18px,2.5vw,26px);font-weight:600;color:var(--white);line-height:1;margin-bottom:4px;display:block;word-break:break-word;}
+.kpi-sub{font-size:10px;color:var(--gold);font-weight:500;display:block;}
+.gold-callout{background:rgba(201,168,76,0.07);border:1px solid rgba(201,168,76,0.25);border-left:3px solid var(--gold);border-radius:2px;padding:14px 16px;margin-top:14px;min-width:0;word-break:break-word;overflow-wrap:break-word;}
+.teal-callout{background:rgba(26,107,107,0.1);border:1px solid rgba(37,145,142,0.3);border-left:3px solid var(--teal-2);border-radius:2px;padding:14px 16px;margin-top:14px;min-width:0;word-break:break-word;overflow-wrap:break-word;}
+.green-callout{background:rgba(61,171,114,0.07);border:1px solid rgba(61,171,114,0.25);border-left:3px solid var(--green);border-radius:2px;padding:14px 16px;margin-top:14px;min-width:0;word-break:break-word;overflow-wrap:break-word;}
+.gc-label{font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:4px;}
+.gc-text{font-size:11px;color:var(--slate-2);line-height:1.55;display:block;word-break:break-word;overflow-wrap:break-word;}
+.gold-callout .gc-label{color:var(--gold);}.teal-callout .gc-label{color:var(--teal-2);}.green-callout .gc-label{color:var(--green);}
+.fact-chip{background:rgba(255,255,255,0.02);border:1px solid var(--border);border-radius:2px;padding:10px 12px;min-width:0;word-break:break-word;overflow-wrap:break-word;}
+.fc-label{font-size:8px;letter-spacing:2px;text-transform:uppercase;color:var(--slate);margin-bottom:4px;display:block;}
+.fc-val{font-size:12px;font-weight:600;color:var(--white);display:block;word-break:break-word;}
+.table-scroll{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;display:block;scrollbar-width:thin;scrollbar-color:var(--gold) rgba(255,255,255,0.05);}
+.table-scroll::-webkit-scrollbar{height:4px;}
+.table-scroll::-webkit-scrollbar-track{background:rgba(255,255,255,0.04);}
+.table-scroll::-webkit-scrollbar-thumb{background:var(--gold);border-radius:2px;}
+.table-scroll--compact table{min-width:300px;}
+.swipe-hint{display:none;text-align:center;font-size:9px;color:var(--slate);margin-bottom:8px;letter-spacing:2px;text-transform:uppercase;}
+table{width:100%;min-width:500px;border-collapse:collapse;font-size:11.5px;}
+thead tr{background:linear-gradient(90deg,rgba(201,168,76,0.2),rgba(201,168,76,0.08));border-bottom:1px solid rgba(201,168,76,0.4);}
+thead th{padding:12px 14px;text-align:left;font-size:8.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
+tbody tr{border-bottom:1px solid rgba(255,255,255,0.04);transition:background 0.2s;}
+tbody tr:hover{background:rgba(201,168,76,0.035);}
+tbody td{padding:12px 14px;color:var(--slate-2);vertical-align:middle;font-variant-numeric:tabular-nums;}
+tbody td.gold{color:var(--gold);font-weight:700;}tbody td.green{color:var(--green);font-weight:600;}
+tbody td.teal{color:var(--teal-2);font-weight:600;}tbody td.white{color:var(--white);font-weight:600;}
+tbody td.lime{color:#B8E04A;font-weight:700;}
+tfoot tr{background:rgba(201,168,76,0.05);border-top:1px solid var(--border);}
+tfoot td{padding:12px 14px;font-size:10px;font-style:italic;color:var(--slate);}
+.stat-row,.market-stat-row,.apac-row,.apac-stat-row{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;padding:12px 0;border-bottom:1px solid rgba(201,168,76,0.08);}
+.stat-row:last-child,.market-stat-row:last-child,.apac-row:last-child,.apac-stat-row:last-child{border-bottom:none;}
+.stat-label,.ms-label,.apac-label,.as-label{font-size:10px;color:var(--slate-2);flex:1;min-width:0;word-break:break-word;display:block;}
+.stat-val,.ms-val,.apac-value,.as-val{font-size:12px;font-weight:700;white-space:nowrap;flex-shrink:0;text-align:right;display:block;}
+.stat-val{color:var(--white);}.ms-val{color:var(--white);}.apac-value{color:var(--teal-2);}.as-val{color:var(--teal-2);}
+.bar-label-row,.cost-bar-label,.rbar-header{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:6px;margin-bottom:5px;}
+.bar-name,.cbl-name,.rbar-label{font-size:10px;color:var(--slate-2);flex:1;min-width:0;word-break:break-word;}
+.bar-val,.cbl-val,.rbar-val{font-size:10px;font-weight:700;color:var(--white);white-space:nowrap;flex-shrink:0;}
+.bar-track{height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;margin-bottom:14px;}
+.bar-fill{height:100%;border-radius:4px;}
+.sbr-header{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:6px;margin-bottom:5px;}
+.sbr-label{font-size:10px;color:var(--slate-2);flex:1;min-width:0;word-break:break-word;}
+.sbr-score{font-size:10px;font-weight:700;color:var(--gold);white-space:nowrap;flex-shrink:0;}
+.sbr-track{height:6px;background:rgba(255,255,255,0.05);border-radius:3px;overflow:hidden;}
+.sbr-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--gold),var(--gold-bright));}
+.timeline{position:relative;padding-left:24px;}
+.timeline::before{content:'';position:absolute;left:6px;top:0;bottom:0;width:1px;background:linear-gradient(180deg,var(--gold),rgba(201,168,76,0.1));}
+.tl-step{position:relative;margin-bottom:28px;}
+.tl-step:last-child{margin-bottom:0;}
+.tl-dot{width:13px;height:13px;border-radius:50%;background:var(--navy-2);border:2px solid var(--gold);position:absolute;left:-24px;top:2px;}
+.tl-dot.active{background:var(--gold);box-shadow:0 0 10px rgba(201,168,76,0.5);}
+.tl-dot.pulse{background:var(--gold);animation:dotPulse 2s ease-in-out infinite;}
+@keyframes dotPulse{0%,100%{box-shadow:0 0 4px rgba(201,168,76,0.4)}50%{box-shadow:0 0 16px rgba(201,168,76,0.8)}}
+.tl-year{font-size:8px;font-weight:700;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:4px;display:block;}
+.tl-title{font-size:13px;font-weight:600;color:var(--white);margin-bottom:6px;display:block;}
+.tl-desc{font-size:11px;color:var(--slate-2);line-height:1.55;}
+.risk-high{display:inline-block;padding:3px 8px;background:rgba(220,53,53,0.15);color:#FF6B6B;border:1px solid rgba(220,53,53,0.3);border-radius:2px;font-size:9px;font-weight:700;letter-spacing:1px;}
+.risk-medium{display:inline-block;padding:3px 8px;background:rgba(255,165,0,0.15);color:#FFA500;border:1px solid rgba(255,165,0,0.3);border-radius:2px;font-size:9px;font-weight:700;letter-spacing:1px;}
+.risk-low{display:inline-block;padding:3px 8px;background:rgba(61,171,114,0.15);color:#3DAB72;border:1px solid rgba(61,171,114,0.3);border-radius:2px;font-size:9px;font-weight:700;letter-spacing:1px;}
+.tier-subject{display:inline-block;padding:3px 8px;background:rgba(201,168,76,0.15);color:var(--gold);border:1px solid rgba(201,168,76,0.3);border-radius:2px;font-size:9px;font-weight:700;}
+.tier-upscale{display:inline-block;padding:3px 8px;background:rgba(37,145,142,0.15);color:var(--teal-2);border:1px solid rgba(37,145,142,0.3);border-radius:2px;font-size:9px;font-weight:700;}
+.tier-luxury{display:inline-block;padding:3px 8px;background:rgba(61,171,114,0.15);color:var(--green);border:1px solid rgba(61,171,114,0.3);border-radius:2px;font-size:9px;font-weight:700;}
+.best-badge{display:inline-block;background:var(--gold);color:var(--navy);font-size:8px;font-weight:800;letter-spacing:2px;padding:4px 10px;margin-bottom:10px;text-transform:uppercase;}
+.sc-icon{font-size:22px;margin-bottom:10px;}
+.sc-name{font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;display:block;}
+.sc-title{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--white);margin-bottom:4px;display:block;}
+.sc-desc{font-size:10.5px;color:var(--slate-2);line-height:1.5;margin-bottom:14px;display:block;}
+.metric-row{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:4px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,0.04);font-size:11px;}
+.metric-row:last-child{border-bottom:none;}
+.mr-label{color:var(--slate);flex:1;min-width:0;}
+.mr-val{font-weight:700;color:var(--white);white-space:nowrap;flex-shrink:0;}
+.mr-val.gold{color:var(--gold);}.mr-val.green{color:var(--green);}.mr-val.teal{color:var(--teal-2);}.mr-val.lime{color:#B8E04A;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+.fade-up{animation:fadeUp 0.65s ease both;}
+.d1{animation-delay:0.08s;}.d2{animation-delay:0.16s;}.d3{animation-delay:0.24s;}.d4{animation-delay:0.32s;}
+.pill-grid{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:28px;}
+.pill{background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.25);border-radius:20px;padding:7px 16px;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;align-items:center;}.contact-grid>*{min-width:0;}
+.contact-footer{background:var(--navy-2);border-top:1px solid var(--border);padding:48px 40px;}
+.disclaimer{background:var(--navy);border-top:1px solid rgba(201,168,76,0.06);padding:32px 40px;text-align:center;}
+.disclaimer p{font-size:9px;color:var(--slate);line-height:1.8;max-width:900px;margin:0 auto;letter-spacing:0.5px;}
+@media(max-width:900px){.kpi-ribbon{grid-template-columns:repeat(4,1fr);}.scenario-grid{grid-template-columns:repeat(2,1fr);}.price-strip{grid-template-columns:repeat(3,1fr);}.swipe-hint{display:block;}.contact-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:800px){.two-col,.market-grid,.repcost-grid,.exit-grid,.sentiment-grid{grid-template-columns:1fr;}.scenario-grid{grid-template-columns:1fr 1fr;}.contact-grid{grid-template-columns:1fr;gap:24px;}}
+@media(max-width:700px){.hero{padding:40px 24px 36px;}.hero-layout{flex-direction:column;}.joe-wordmark{text-align:left;}.container{padding:0 20px;}.section{padding:44px 0;}.deal-box{padding:40px 24px;}.contact-footer{padding:40px 20px;}}
+@media(max-width:500px){.kpi-ribbon{grid-template-columns:repeat(2,1fr);}.price-strip{grid-template-columns:repeat(2,1fr);}.scenario-grid{grid-template-columns:1fr;}.sh-title{white-space:normal;word-break:break-word;letter-spacing:2px;font-size:8px;}.sh-line{display:none;}}
+@media(max-width:480px){html,body{overflow-x:hidden;width:100%;max-width:100vw;}.container{padding:0 16px;}.section{padding:32px 0;}.card{padding:16px;}.deal-box{padding:24px 16px;}.bar-label-row,.cost-bar-label,.rbar-header{flex-direction:column;gap:2px;}.bar-val,.cbl-val,.rbar-val{text-align:left;}.stat-row,.market-stat-row,.apac-row,.apac-stat-row{flex-direction:column;align-items:flex-start;gap:4px;}.stat-val,.ms-val,.apac-value,.as-val{text-align:left;}thead th{padding:10px;font-size:7.5px;letter-spacing:1px;}tbody td{padding:10px;font-size:10px;}tfoot td{padding:10px;}}
+
+/* ── FIXED NAV HEADER ── */
+.jc-nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 9999;
+  background: rgba(8,21,42,0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,0.25);
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  box-shadow: 0 2px 32px rgba(0,0,0,0.45);
+}
+.jc-nav-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.jc-nav-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.jc-nav-divider {
+  width: 1px;
+  height: 20px;
+  background: rgba(201,168,76,0.3);
+}
+.jc-nav-asset {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 8.5px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--slate-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 340px;
+}
+.jc-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+.jc-nav-price {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--gold);
+  white-space: nowrap;
+}
+.jc-nav-irr {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--green);
+  white-space: nowrap;
+}
+.jc-nav-contact {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 8.5px;
+  font-weight: 600;
+  color: var(--slate-2);
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+.jc-nav-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  animation: navPulse 2s ease-in-out infinite;
+  flex-shrink: 0;
+}
+@keyframes navPulse {
+  0%,100% { opacity: 1; box-shadow: 0 0 4px rgba(201,168,76,0.6); }
+  50%      { opacity: 0.6; box-shadow: 0 0 10px rgba(201,168,76,0.3); }
+}
+/* Push body content down so marquee strip isn't hidden under fixed nav */
+body { padding-top: 52px; }
+@media (max-width: 700px) {
+  .jc-nav { padding: 0 16px; height: 48px; }
+  body { padding-top: 48px; }
+  .jc-nav-asset { display: none; }
+  .jc-nav-divider { display: none; }
+  .jc-nav-price { font-size: 8px; }
+  .jc-nav-irr   { font-size: 8px; }
+  .jc-nav-contact { display: none; }
+}
+@media (max-width: 480px) {
+  .jc-nav-price { display: none; }
+}
+
+</style>
+</head>
+<body>
+<nav class="jc-nav">
+  <div class="jc-nav-left">
+    <span class="jc-nav-logo">Joe Collection</span>
+    <div class="jc-nav-divider"></div>
+    <span class="jc-nav-asset">Prime Land Sea &amp; Mountain View &bull; Patong Hillside &bull; Phuket</span>
+  </div>
+  <div class="jc-nav-right">
+    <div class="jc-nav-dot"></div>
+    <span class="jc-nav-price">&#3647;70,000,000</span>
+    <span class="jc-nav-irr">IRR 22&ndash;30%</span>
+    <span class="jc-nav-contact">Monthon &bull; +66 80-657-8387</span>
+  </div>
+</nav>
+
+<div class="marquee-strip" onmouseenter="this.querySelector('.marquee-inner').style.animationPlayState='paused'" onmouseleave="this.querySelector('.marquee-inner').style.animationPlayState='running'">
+  <div style="display:flex;overflow:hidden;width:100%;">
+    <div class="marquee-inner">
+      <span class="marquee-item">Prime Land Sea &amp; Mountain View &bull; Phrabaramee-Patong Rd &bull; Phuket</span>
+      <span class="marquee-item">3-2-56 Rai &bull; 5,824 Sqm &bull; 75m Frontage Hwy 4029</span>
+      <span class="marquee-item">Freehold Nor Sor 3 Kor &bull; Title No. 8336 &bull; Upgradable to Chanote</span>
+      <span class="marquee-item">Asking Price &#3647;70,000,000 &bull; &#3647;12,019/Sqm &bull; &#3647;19.4M/Rai</span>
+      <span class="marquee-item">Target IRR 22-30% &bull; MOIC 2.5-4.0x &bull; Exit Year 5-7</span>
+      <span class="marquee-item">GDV Potential &#3647;360-500MB &bull; Resort / Ultra Villas / Med-Wellness</span>
+      <span class="marquee-item">Patong Land Market &#3647;45-350M/Rai &bull; Subject at 94% Discount to Peak</span>
+      <span class="marquee-item">Kathu-Patong Expressway &bull; &#3647;10.96B &bull; Construction 2026 &bull; Open 2029</span>
+      <span class="marquee-item">Neighbours: Wyndham Sea Pearl &bull; AtEase Phuket &bull; Sky View Resort</span>
+      <span class="marquee-item">Phuket ADR +5% YoY 2025 &bull; OCC 79.5% H1 &bull; Luxury Premium +37.3%</span>
+      <span class="marquee-item">Airport 17.4M Pax 2025 &bull; 39% Above Design Capacity</span>
+      <span class="marquee-item">Joe Collection &bull; Monthon &bull; +66 80-657-8387 &bull; joecollection.m@gmail.com</span>
+      <span class="marquee-item">&#10022; Strictly Confidential &bull; For Qualified Investors Only &#10022;</span>
+      <span class="marquee-item">Prime Land Sea &amp; Mountain View &bull; Phrabaramee-Patong Rd &bull; Phuket</span>
+      <span class="marquee-item">3-2-56 Rai &bull; 5,824 Sqm &bull; 75m Frontage Hwy 4029</span>
+      <span class="marquee-item">Freehold Nor Sor 3 Kor &bull; Title No. 8336 &bull; Upgradable to Chanote</span>
+      <span class="marquee-item">Asking Price &#3647;70,000,000 &bull; &#3647;12,019/Sqm &bull; &#3647;19.4M/Rai</span>
+      <span class="marquee-item">Target IRR 22-30% &bull; MOIC 2.5-4.0x &bull; Exit Year 5-7</span>
+      <span class="marquee-item">GDV Potential &#3647;360-500MB &bull; Resort / Ultra Villas / Med-Wellness</span>
+      <span class="marquee-item">Patong Land Market &#3647;45-350M/Rai &bull; Subject at 94% Discount to Peak</span>
+      <span class="marquee-item">Kathu-Patong Expressway &bull; &#3647;10.96B &bull; Construction 2026 &bull; Open 2029</span>
+      <span class="marquee-item">Neighbours: Wyndham Sea Pearl &bull; AtEase Phuket &bull; Sky View Resort</span>
+      <span class="marquee-item">Phuket ADR +5% YoY 2025 &bull; OCC 79.5% H1 &bull; Luxury Premium +37.3%</span>
+      <span class="marquee-item">Airport 17.4M Pax 2025 &bull; 39% Above Design Capacity</span>
+      <span class="marquee-item">Joe Collection &bull; Monthon &bull; +66 80-657-8387 &bull; joecollection.m@gmail.com</span>
+      <span class="marquee-item">&#10022; Strictly Confidential &bull; For Qualified Investors Only &#10022;</span>
+    </div>
+  </div>
+</div>
+<div class="ticker-strip" onmouseenter="this.querySelector('.ticker-inner').style.animationPlayState='paused'" onmouseleave="this.querySelector('.ticker-inner').style.animationPlayState='running'">
+  <div class="live-badge"><div class="live-dot"></div>LIVE DATA</div>
+  <div class="ticker-track">
+    <div class="ticker-inner">
+      <span class="t-item">Asking Price <span class="gold">&#3647;70MB [&#3647;12,019/sqm]</span></span><span class="t-item">Land Size <span class="white">3-2-56 Rai [5,824 sqm]</span></span><span class="t-item">Road Frontage <span class="white">75m [Hwy 4029]</span></span><span class="t-item">Target IRR <span class="green">22-30%</span></span><span class="t-item">MOIC <span class="green">2.5-4.0x</span></span><span class="t-item">Land Bank MOIC 2031 <span class="green">2.4-3.4x [Zero Dev Risk]</span></span><span class="t-item">Patong Land Peak <span class="gold">&#3647;350M/Rai [Highest Thailand]</span></span><span class="t-item">Subject Price <span class="green">&#3647;19.4M/Rai [-94% below peak]</span></span><span class="t-item">Title <span class="white">Nor Sor 3 Kor [Chanote Upgradable]</span></span><span class="t-item">Zoning <span class="white">Low Rise Commercial + Residential</span></span><span class="t-item">Phuket ADR 2025 <span class="teal">+5% YoY [C9 Hotelworks 2026]</span></span><span class="t-item">Phuket OCC H1 2025 <span class="teal">79.5% [Jan Peak 91.8%]</span></span><span class="t-item">Full Year OCC 2025 <span class="teal">78-80% [Q4 85%+]</span></span><span class="t-item">Luxury ADR Premium <span class="green">+37.3% vs market avg</span></span><span class="t-item">Expressway <span class="gold">&#3647;10.96B [Constr. 2026 / Open 2029]</span></span><span class="t-item">Airport Pax 2025 <span class="teal">17.4M [39% above capacity]</span></span><span class="t-item">Phuket Arrivals 2025 <span class="teal">8.8M [Russia #1 Source]</span></span><span class="t-item">Land Appreciation 20yr <span class="green">+10.7% p.a. [AREA]</span></span><span class="t-item">GDV Resort <span class="gold">&#3647;380-500MB</span></span><span class="t-item">GDV Villas <span class="gold">&#3647;360-420MB</span></span><span class="t-item">Exit Multiple <span class="gold">10-14x EBITDA [Year 6-7]</span></span><span class="t-item">IHG Kamala 2025 <span class="green">&#3647;2.5B Residences [2 Michelin Keys]</span></span>
+      <span class="t-item">Asking Price <span class="gold">&#3647;70MB [&#3647;12,019/sqm]</span></span><span class="t-item">Land Size <span class="white">3-2-56 Rai [5,824 sqm]</span></span><span class="t-item">Road Frontage <span class="white">75m [Hwy 4029]</span></span><span class="t-item">Target IRR <span class="green">22-30%</span></span><span class="t-item">MOIC <span class="green">2.5-4.0x</span></span><span class="t-item">Land Bank MOIC 2031 <span class="green">2.4-3.4x [Zero Dev Risk]</span></span><span class="t-item">Patong Land Peak <span class="gold">&#3647;350M/Rai [Highest Thailand]</span></span><span class="t-item">Subject Price <span class="green">&#3647;19.4M/Rai [-94% below peak]</span></span><span class="t-item">Title <span class="white">Nor Sor 3 Kor [Chanote Upgradable]</span></span><span class="t-item">Zoning <span class="white">Low Rise Commercial + Residential</span></span><span class="t-item">Phuket ADR 2025 <span class="teal">+5% YoY [C9 Hotelworks 2026]</span></span><span class="t-item">Phuket OCC H1 2025 <span class="teal">79.5% [Jan Peak 91.8%]</span></span><span class="t-item">Full Year OCC 2025 <span class="teal">78-80% [Q4 85%+]</span></span><span class="t-item">Luxury ADR Premium <span class="green">+37.3% vs market avg</span></span><span class="t-item">Expressway <span class="gold">&#3647;10.96B [Constr. 2026 / Open 2029]</span></span><span class="t-item">Airport Pax 2025 <span class="teal">17.4M [39% above capacity]</span></span><span class="t-item">Phuket Arrivals 2025 <span class="teal">8.8M [Russia #1 Source]</span></span><span class="t-item">Land Appreciation 20yr <span class="green">+10.7% p.a. [AREA]</span></span><span class="t-item">GDV Resort <span class="gold">&#3647;380-500MB</span></span><span class="t-item">GDV Villas <span class="gold">&#3647;360-420MB</span></span><span class="t-item">Exit Multiple <span class="gold">10-14x EBITDA [Year 6-7]</span></span><span class="t-item">IHG Kamala 2025 <span class="green">&#3647;2.5B Residences [2 Michelin Keys]</span></span>
+    </div>
+  </div>
+</div>
+<div class="hero">
+  <div class="hero-layout">
+    <div class="hero-left fade-up">
+      <div class="badge-row">
+        <span class="badge">Vacant Freehold Land</span>
+        <span class="badge teal-badge">NS3K &middot; Title 8336</span>
+        <span class="badge green-badge">Sea &amp; Mountain View</span>
+        <span class="badge">Low Rise Commercial Zone</span>
+        <span class="badge teal-badge">Expressway Terminus 2029</span>
+        <span class="badge green-badge">4 Development Paths</span>
+      </div>
+      <h1>Prime Land<br><em>Patong Hillside</em><br>Phuket</h1>
+      <p class="hero-tagline">Phrabaramee Road (Hwy 4029) &middot; Pa Tong &middot; Kathu District &middot; Phuket Province</p>
+      <p class="hero-sub">3-2-56 Rai of irreplaceable freehold hillside land at the Kathu terminus of the &#3647;10.96 billion Patong Expressway &mdash; commanding panoramic sea and mountain views, flanked by three operating resort neighbours, and priced at a structural 94% discount to Patong&rsquo;s recorded peak land value of &#3647;350M/Rai.</p>
+    </div>
+    <div class="joe-wordmark fade-up d2">
+      <span class="joe-wm-top">Presented by</span>
+      <span class="joe-wm-main">Joe Collection</span>
+      <span class="joe-wm-sub">Investment Advisory &middot; Thailand</span>
+    </div>
+  </div>
+  <div class="price-strip" style="margin-top:32px;">
+    <div class="price-cell"><span class="pc-label">Asking Price</span><span class="pc-value gold">&#3647;70,000,000</span></div>
+    <div class="price-cell"><span class="pc-label">Per Sqm</span><span class="pc-value">&#3647;12,019/sqm</span></div>
+    <div class="price-cell"><span class="pc-label">Per Rai (Equiv.)</span><span class="pc-value">&#3647;19.4M/Rai</span></div>
+    <div class="price-cell"><span class="pc-label">Patong Land Market</span><span class="pc-value gold">&#3647;45&ndash;350M/Rai</span></div>
+    <div class="price-cell"><span class="pc-label">Target IRR</span><span class="pc-value green">22&ndash;30%</span></div>
+    <div class="price-cell"><span class="pc-label">Target MOIC</span><span class="pc-value green">2.5&ndash;4.0&times;</span></div>
+  </div>
+</div>
+
+<!-- 01 KPI RIBBON -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">01</span><span class="sh-title">Property at a Glance</span><div class="sh-line"></div></div>
+  <div class="kpi-ribbon">
+    <div class="kpi-cell"><span class="kpi-label">Land Area</span><span class="kpi-value">3-2-56</span><span class="kpi-sub">Rai &middot; 5,824 Sqm</span></div>
+    <div class="kpi-cell"><span class="kpi-label">Road Frontage</span><span class="kpi-value">75m</span><span class="kpi-sub">Highway 4029</span></div>
+    <div class="kpi-cell"><span class="kpi-label">Tenure</span><span class="kpi-value" style="font-size:clamp(14px,2vw,20px);">NS3K</span><span class="kpi-sub">Freehold &middot; Chanote Path</span></div>
+    <div class="kpi-cell"><span class="kpi-label">Title Ref</span><span class="kpi-value">8336</span><span class="kpi-sub">Vol. 84&#3585; &middot; Page 36</span></div>
+    <div class="kpi-cell"><span class="kpi-label">Zoning</span><span class="kpi-value" style="font-size:clamp(13px,1.8vw,18px);">LR Com.</span><span class="kpi-sub">Low Rise Commercial</span></div>
+    <div class="kpi-cell"><span class="kpi-label">Asking Price</span><span class="kpi-value" style="color:var(--gold);">&#3647;70M</span><span class="kpi-sub">&#3647;12,019/Sqm</span></div>
+    <div class="kpi-cell"><span class="kpi-label">Target IRR</span><span class="kpi-value" style="color:#3DAB72;">22&ndash;30%</span><span class="kpi-sub">Across 4 Scenarios</span></div>
+    <div class="kpi-cell"><span class="kpi-label">Expressway Open</span><span class="kpi-value" style="font-size:clamp(15px,2vw,22px);">2029</span><span class="kpi-sub">Kathu Terminus &middot; &#3647;10.96B</span></div>
+  </div>
+</div>
+</div>
+
+<!-- 02 ASSET OVERVIEW -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">02</span><span class="sh-title">Asset Overview &amp; Location Intelligence</span><div class="sh-line"></div></div>
+  <div class="two-col">
+    <div class="card">
+      <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">Property DNA</div>
+      <div class="fact-chip-grid">
+        <div class="fact-chip"><span class="fc-label">Property Type</span><span class="fc-val">Vacant Developable Land</span></div>
+        <div class="fact-chip"><span class="fc-label">Sub-Location</span><span class="fc-val">Pa Tong, Kathu District</span></div>
+        <div class="fact-chip"><span class="fc-label">Coordinates</span><span class="fc-val">7.9033&deg;N &middot; 98.3148&deg;E</span></div>
+        <div class="fact-chip"><span class="fc-label">Total Area</span><span class="fc-val">5,824 Sqm &middot; 1,456 Sq.Wah</span></div>
+        <div class="fact-chip"><span class="fc-label">Road Frontage</span><span class="fc-val">75m on Highway 4029</span></div>
+        <div class="fact-chip"><span class="fc-label">Views</span><span class="fc-val">Sea &amp; Mountain Panorama</span></div>
+        <div class="fact-chip"><span class="fc-label">North Boundary</span><span class="fc-val">Phrabaramee Rd (Hwy 4029)</span></div>
+        <div class="fact-chip"><span class="fc-label">West Boundary</span><span class="fc-val">AtEase Phuket Patong Resort</span></div>
+      </div>
+      <div class="gold-callout">
+        <span class="gc-label">Expressway Catalyst &mdash; Verified Facts (June 2026)</span>
+        <span class="gc-text">Cabinet approved Aug 2025 &middot; Budget &#3647;10.96B (EXAT Design &amp; Build) &middot; Land expropriation &#3647;5.75B complete &middot; Site clearance completed September 2025 (~230 recipients compensated) &middot; Construction commences 2026 &middot; Opening target 2029&ndash;30. Route: 900m elevated + 1.85km tunnel under Khao Nakkerd + 1.23km elevated to Kathu terminus on Hwy 4029. November 2025 scope revision (2-lane tunnel, DLT transfer, toll-free) is a design simplification &mdash; not a cancellation. The expressway is confirmed infrastructure.</span>
+      </div>
+      <div class="teal-callout">
+        <span class="gc-label">NS3K &rarr; Chanote Upgrade Path</span>
+        <span class="gc-text">Nor Sor 3 Kor (Title No. 8336, Vol. 84&#3585;, Page 36) is a fully transactable, mortgageable freehold title. The Department of Lands Chanote upgrade takes 60&ndash;90 days post-acquisition &mdash; eliminating the sole title-related risk factor and materially improving refinancing and exit options.</span>
+      </div>
+    </div>
+    <div class="card teal">
+      <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--teal-2);margin-bottom:16px;">Location Intelligence</div>
+      <div class="market-stat-row"><span class="ms-label">Distance to Patong Beach</span><span class="ms-val">~1.5 km &middot; 5 min drive</span></div>
+      <div class="market-stat-row"><span class="ms-label">Distance to Phuket Int&rsquo;l Airport</span><span class="ms-val">~35 km &middot; 40 min</span></div>
+      <div class="market-stat-row"><span class="ms-label">Adjacent North</span><span class="ms-val">Hwy 4029 &middot; Wyndham Sea Pearl Resort</span></div>
+      <div class="market-stat-row"><span class="ms-label">Adjacent West (Boundary)</span><span class="ms-val">AtEase Phuket Patong Resort</span></div>
+      <div class="market-stat-row"><span class="ms-label">Adjacent South</span><span class="ms-val">Sky View Resort &middot; Private Land</span></div>
+      <div class="market-stat-row"><span class="ms-label">Patong Land Market Range (AREA 2024)</span><span class="ms-val" style="color:var(--gold);">&#3647;45&ndash;350M/Rai</span></div>
+      <div class="market-stat-row"><span class="ms-label">Subject Price Per Rai Equivalent</span><span class="ms-val" style="color:var(--green);">&#3647;19.4M/Rai &middot; &minus;94% vs peak</span></div>
+      <div class="market-stat-row"><span class="ms-label">Post-Expressway Hillside Projection</span><span class="ms-val">&#3647;45&ndash;90M/Rai (2029&ndash;31)</span></div>
+      <div class="teal-callout">
+        <span class="gc-label">Three-Resort Micro-Location Proof</span>
+        <span class="gc-text">Wyndham Sea Pearl (north, 242 keys), AtEase Phuket Patong (west boundary), and Sky View Resort (south) represent three independent institutional investors making three separate investment decisions &mdash; all converging within 500 metres of this site. Market demand at the micro-location is proven, not speculative.</span>
+      </div>
+      <div class="green-callout">
+        <span class="gc-label">Primary Buyer Segments &middot; Sub-Market</span>
+        <span class="gc-text">Russian Expatriates (#1 Phuket source 2025) &middot; European &amp; UK Buyers (long-stay villas) &middot; Western Executives (branded residences) &middot; HNW Thai Families (compound/retreat). All four segments actively transacting within 5km of this site.</span>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- 03 SCENARIOS -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">03</span><span class="sh-title">Development &amp; Investment Scenarios</span><div class="sh-line"></div></div>
+  <div class="scenario-grid">
+    <div class="scenario-card">
+      <div class="sc-icon">&#127956;</div>
+      <span class="sc-name">Scenario A</span>
+      <span class="sc-title">Strategic Land Bank</span>
+      <span class="sc-desc">Acquire and hold through expressway completion. Pure capital appreciation &mdash; zero construction risk, zero operational complexity. The absolute floor of the investment thesis.</span>
+      <div class="metric-row"><span class="mr-label">Entry Cost</span><span class="mr-val gold">&#3647;70MB</span></div>
+      <div class="metric-row"><span class="mr-label">Post-Expressway Value (2029&ndash;31)</span><span class="mr-val green">&#3647;140&ndash;200MB</span></div>
+      <div class="metric-row"><span class="mr-label">Implied Land Value / Rai</span><span class="mr-val teal">&#3647;38&ndash;55M/Rai</span></div>
+      <div class="metric-row"><span class="mr-label">Gross Capital Gain</span><span class="mr-val green">&#3647;70&ndash;130MB</span></div>
+      <div class="metric-row"><span class="mr-label">IRR (5yr Hold)</span><span class="mr-val green">22&ndash;26%</span></div>
+      <div class="metric-row"><span class="mr-label">MOIC</span><span class="mr-val green">2.0&ndash;2.9&times;</span></div>
+      <div class="metric-row"><span class="mr-label">Exit Year</span><span class="mr-val">Year 4&ndash;5</span></div>
+      <div class="metric-row"><span class="mr-label">Risk</span><span class="mr-val"><span class="risk-low">LOW</span></span></div>
+    </div>
+    <div class="scenario-card gold-border">
+      <div class="best-badge">&#9733; Best Scenario</div>
+      <div class="sc-icon">&#127968;</div>
+      <span class="sc-name">Scenario B</span>
+      <span class="sc-title">Boutique Luxury Resort</span>
+      <span class="sc-desc">40&ndash;55 key hillside pool-villa resort. 4&#9733;+ brand-flagged or independent managed. Sea-view positioning drives 30&ndash;60% ADR premium over adjacent comp-set (Wyndham est. &#3647;4,200&ndash;5,500).</span>
+      <div class="metric-row"><span class="mr-label">Total Investment (Land + Dev)</span><span class="mr-val gold">&#3647;280&ndash;340MB</span></div>
+      <div class="metric-row"><span class="mr-label">Stabilised ADR</span><span class="mr-val green">&#3647;7,000&ndash;8,500</span></div>
+      <div class="metric-row"><span class="mr-label">Stabilised Occupancy</span><span class="mr-val teal">70&ndash;75%</span></div>
+      <div class="metric-row"><span class="mr-label">Stabilised NOI</span><span class="mr-val green">&#3647;32&ndash;42MB/yr</span></div>
+      <div class="metric-row"><span class="mr-label">GDV / Exit (10&ndash;12&times; EBITDA)</span><span class="mr-val gold">&#3647;380&ndash;500MB</span></div>
+      <div class="metric-row"><span class="mr-label">IRR</span><span class="mr-val lime">26&ndash;30%</span></div>
+      <div class="metric-row"><span class="mr-label">MOIC</span><span class="mr-val lime">2.5&ndash;3.4&times;</span></div>
+      <div class="metric-row"><span class="mr-label">Risk</span><span class="mr-val"><span class="risk-medium">MEDIUM</span></span></div>
+    </div>
+    <div class="scenario-card">
+      <div class="sc-icon">&#127968;</div>
+      <span class="sc-name">Scenario C</span>
+      <span class="sc-title">Ultra Luxury Villas</span>
+      <span class="sc-desc">12&ndash;18 branded sea-view pool villas &mdash; freehold sell-down. Targets the Kamala &ldquo;Millionaire&rsquo;s Mile&rdquo; buyer segment. Highest MOIC ceiling of all four paths.</span>
+      <div class="metric-row"><span class="mr-label">Total Investment (Land + Dev)</span><span class="mr-val gold">&#3647;220&ndash;280MB</span></div>
+      <div class="metric-row"><span class="mr-label">Units</span><span class="mr-val white">12&ndash;18 Pool Villas</span></div>
+      <div class="metric-row"><span class="mr-label">Target Price Per Villa</span><span class="mr-val green">&#3647;20&ndash;35MB/unit</span></div>
+      <div class="metric-row"><span class="mr-label">GDV</span><span class="mr-val gold">&#3647;360&ndash;420MB</span></div>
+      <div class="metric-row"><span class="mr-label">Developer Margin</span><span class="mr-val green">38&ndash;50%</span></div>
+      <div class="metric-row"><span class="mr-label">IRR</span><span class="mr-val green">24&ndash;28%</span></div>
+      <div class="metric-row"><span class="mr-label">MOIC</span><span class="mr-val green">2.8&ndash;4.0&times;</span></div>
+      <div class="metric-row"><span class="mr-label">Risk</span><span class="mr-val"><span class="risk-medium">MEDIUM</span></span></div>
+    </div>
+    <div class="scenario-card">
+      <div class="sc-icon">&#127807;</div>
+      <span class="sc-name">Scenario D</span>
+      <span class="sc-title">Medical Wellness Retreat</span>
+      <span class="sc-desc">20&ndash;30 key premium wellness residence &mdash; longevity programs, F&amp;B, holistic suites. BOI incentives applicable. Phuket&rsquo;s fastest-growing segment. Rate premium 2&ndash;3&times; standard hotels.</span>
+      <div class="metric-row"><span class="mr-label">Total Investment (Land + Dev)</span><span class="mr-val gold">&#3647;200&ndash;260MB</span></div>
+      <div class="metric-row"><span class="mr-label">Target ADR (Wellness Premium)</span><span class="mr-val green">&#3647;12,000&ndash;18,000</span></div>
+      <div class="metric-row"><span class="mr-label">Stabilised Occupancy</span><span class="mr-val teal">60&ndash;65%</span></div>
+      <div class="metric-row"><span class="mr-label">Stabilised Revenue</span><span class="mr-val green">&#3647;45&ndash;65MB/yr</span></div>
+      <div class="metric-row"><span class="mr-label">Exit Multiple</span><span class="mr-val gold">12&ndash;15&times; EBITDA</span></div>
+      <div class="metric-row"><span class="mr-label">IRR</span><span class="mr-val green">22&ndash;26%</span></div>
+      <div class="metric-row"><span class="mr-label">MOIC</span><span class="mr-val green">2.5&ndash;3.5&times;</span></div>
+      <div class="metric-row"><span class="mr-label">Risk</span><span class="mr-val"><span class="risk-medium">MEDIUM</span></span></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- 04 FINANCIAL MODEL TABLE -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">04</span><span class="sh-title">Financial Model Comparison</span><div class="sh-line"></div></div>
+  <div class="swipe-hint">&#8592; Swipe to see all scenarios &#8594;</div>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Metric</th><th>A &middot; Land Bank</th><th>B &middot; Luxury Resort &#9733;</th><th>C &middot; Ultra Villas</th><th>D &middot; Med-Wellness</th></tr></thead>
+      <tbody>
+        <tr><td class="white">Land Acquisition</td><td class="gold">&#3647;70MB</td><td class="gold">&#3647;70MB</td><td class="gold">&#3647;70MB</td><td class="gold">&#3647;70MB</td></tr>
+        <tr><td class="white">Development CapEx</td><td>Nil</td><td class="white">&#3647;210&ndash;270MB</td><td class="white">&#3647;150&ndash;210MB</td><td class="white">&#3647;130&ndash;190MB</td></tr>
+        <tr><td class="white">Total Investment</td><td>&#3647;70MB</td><td class="gold">&#3647;280&ndash;340MB</td><td class="gold">&#3647;220&ndash;280MB</td><td class="gold">&#3647;200&ndash;260MB</td></tr>
+        <tr><td class="white">Units / Scale</td><td>Hold &middot; No Dev</td><td class="white">40&ndash;55 Keys</td><td class="white">12&ndash;18 Pool Villas</td><td class="white">20&ndash;30 Suites</td></tr>
+        <tr><td class="white">Target ADR / Unit Price</td><td>N/A</td><td class="teal">&#3647;7,000&ndash;8,500</td><td class="teal">&#3647;20&ndash;35MB/unit</td><td class="teal">&#3647;12,000&ndash;18,000</td></tr>
+        <tr><td class="white">Stabilised Occupancy</td><td>N/A</td><td class="teal">70&ndash;75%</td><td class="teal">N/A (sell-down)</td><td class="teal">60&ndash;65%</td></tr>
+        <tr><td class="white">Stabilised Revenue</td><td>N/A</td><td class="green">&#3647;71&ndash;100MB/yr</td><td class="green">GDV Sale</td><td class="green">&#3647;45&ndash;65MB/yr</td></tr>
+        <tr><td class="white">GOP Margin</td><td>N/A</td><td class="green">42&ndash;48%</td><td class="green">N/A</td><td class="green">48&ndash;55%</td></tr>
+        <tr><td class="white">Stabilised NOI</td><td>N/A</td><td class="green">&#3647;32&ndash;42MB/yr</td><td class="green">&#3647;140&ndash;210MB GDV</td><td class="green">&#3647;22&ndash;35MB/yr</td></tr>
+        <tr><td class="white">Exit / GDV</td><td class="gold">&#3647;140&ndash;200MB</td><td class="lime">&#3647;380&ndash;500MB</td><td class="lime">&#3647;360&ndash;420MB</td><td class="lime">&#3647;264&ndash;525MB</td></tr>
+        <tr><td class="white">Gross Profit</td><td class="green">&#3647;70&ndash;130MB</td><td class="lime">&#3647;100&ndash;180MB</td><td class="lime">&#3647;80&ndash;200MB</td><td class="lime">&#3647;64&ndash;265MB</td></tr>
+        <tr><td class="white">IRR</td><td class="gold">22&ndash;26%</td><td class="lime">26&ndash;30%</td><td class="lime">24&ndash;28%</td><td class="gold">22&ndash;26%</td></tr>
+        <tr><td class="white">MOIC</td><td class="gold">2.0&ndash;2.9&times;</td><td class="lime">2.5&ndash;3.4&times;</td><td class="lime">2.8&ndash;4.0&times;</td><td class="gold">2.5&ndash;3.5&times;</td></tr>
+        <tr><td class="white">Exit Year</td><td>Year 4&ndash;5</td><td>Year 6&ndash;7</td><td>Year 4&ndash;5</td><td>Year 6&ndash;8</td></tr>
+        <tr><td class="white">Risk Profile</td><td><span class="risk-low">LOW</span></td><td><span class="risk-medium">MEDIUM</span></td><td><span class="risk-medium">MEDIUM</span></td><td><span class="risk-medium">MEDIUM</span></td></tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td>Verdict</td>
+          <td>Zero execution risk. Pure land-appreciation + expressway uplift play. Minimum viable return for capital preservation investors</td>
+          <td>&#9733; Best risk-adjusted. Highest income-producing exit. Scalable, brandable, institutional-grade asset with post-expressway ADR uplift</td>
+          <td>Highest MOIC ceiling. Ideal for developer-investors with luxury villa sell-down experience and established buyer network in Kamala/Patong</td>
+          <td>Emerging premium segment. BOI incentives could enhance IRR materially. New Bumrungrad Phuket is a direct demand catalyst for this path</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+  <p style="font-size:9.5px;color:var(--slate);margin-top:12px;line-height:1.7;">Sources: C9 Hotelworks Phuket Hotel &amp; Tourism Market Update (March 2026); ZuZu Hospitality Thailand Market Intelligence (February 2026); AREA Thailand Land Market Survey 2024; Knight Frank Thailand Hotel Market 1H 2025; Nation Thailand H2 2025; JLL Thailand Hotel Investment 2025. All projections are indicative estimates for modelling purposes only.</p>
+</div>
+</div>
+
+<!-- 05 COMPETITIVE SET -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">05</span><span class="sh-title">Competitive Set Analysis</span><div class="sh-line"></div></div>
+  <div class="swipe-hint" style="display:block;">&#8592; Swipe to view full table &#8594;</div>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Property</th><th>Keys</th><th>Tier</th><th>Est. ADR (&#3647;)</th><th>Est. OCC</th><th>Est. RevPAR (&#3647;)</th><th>Land Context</th><th>Intel Note</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="gold">Subject &middot; Phrabaramee Rd</td><td class="gold">40&ndash;55 Dev.</td><td><span class="tier-subject">Subject</span></td>
+          <td class="gold">&#3647;7,000&ndash;8,500 (target)</td><td class="gold">72% (target)</td><td class="gold">&#3647;5,040&ndash;6,120 (target)</td>
+          <td class="gold">&#3647;19.4M/Rai &middot; NS3K</td><td class="gold">Sea + Mountain Views &middot; Expwy Terminus</td>
+        </tr>
+        <tr>
+          <td class="white">Wyndham Sea Pearl Resort</td><td>242</td><td><span class="tier-upscale">Upper Scale</span></td>
+          <td class="teal">&#3647;4,200&ndash;5,500</td><td class="teal">65&ndash;70%</td><td class="teal">&#3647;2,940&ndash;3,850</td>
+          <td>16 acres &middot; Hillside &middot; Adjacent N</td><td>8 pools &middot; Mixed reviews 3&ndash;4&#9733; TA 2025</td>
+        </tr>
+        <tr>
+          <td class="white">AtEase Phuket Patong</td><td>~80</td><td><span class="tier-upscale">Boutique 4&#9733;</span></td>
+          <td class="teal">&#3647;3,500&ndash;4,500</td><td class="teal">62&ndash;68%</td><td class="teal">&#3647;2,300&ndash;3,100</td>
+          <td>West Boundary Neighbour</td><td>Direct border hotel &middot; Kathu-Patong Rd</td>
+        </tr>
+        <tr>
+          <td class="white">Sky View Resort Phuket</td><td>~60</td><td><span class="tier-upscale">Boutique 3&#9733;+</span></td>
+          <td class="teal">&#3647;2,800&ndash;3,500</td><td class="teal">60&ndash;65%</td><td class="teal">&#3647;1,900&ndash;2,400</td>
+          <td>Adjacent South Boundary</td><td>Lower brand premium &middot; Hillside position</td>
+        </tr>
+        <tr>
+          <td class="white">InterContinental Phuket</td><td>151</td><td><span class="tier-luxury">Luxury 5&#9733;</span></td>
+          <td class="green">&#3647;12,000&ndash;18,000</td><td class="green">72&ndash;78%</td><td class="green">&#3647;9,000&ndash;14,000</td>
+          <td>Kamala Beachfront &middot; ~2km</td><td>&#3647;2.5B residences 2025 &middot; 2 Michelin Keys</td>
+        </tr>
+        <tr>
+          <td class="white">Andara Resort &amp; Villas Kamala</td><td>65</td><td><span class="tier-luxury">Ultra Luxury</span></td>
+          <td class="green">&#3647;20,000&ndash;35,000</td><td class="green">68&ndash;74%</td><td class="green">&#3647;14,000&ndash;25,000</td>
+          <td>Kamala Millionaire&rsquo;s Mile &middot; ~2km</td><td>Villa comp for Scenario C sell-down</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr><td colspan="8">Subject site developed to 4&ndash;5&#9733; standard targets 30&ndash;60% ADR premium over Wyndham Sea Pearl. Wyndham&rsquo;s mixed guest reviews (maintenance gaps, service inconsistency) create an explicit market gap for superior boutique delivery at this micro-location. Luxury villa (Scenario C) targets the Andara/InterContinental Kamala tier. C9 Hotelworks 2026 confirms luxury segment ADR is +37.3% above Phuket market average &mdash; a premium directly achievable at this site. All ADR estimates are indicative. Source: TripAdvisor, Booking.com, C9 Hotelworks, GuestMetrix 2025/2026.</td></tr>
+      </tfoot>
+    </table>
+  </div>
+</div>
+</div>
+
+<!-- 06 MARKET INTELLIGENCE -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">06</span><span class="sh-title">Market Intelligence</span><div class="sh-line"></div></div>
+  <div class="market-grid">
+    <div class="card">
+      <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">Phuket Market KPIs &middot; 2025/2026</div>
+      <div class="market-stat-row"><span class="ms-label">ADR Growth &middot; Phuket Full Year 2025 (C9 Hotelworks)</span><span class="ms-val" style="color:var(--gold);">+5% YoY</span></div>
+      <div class="market-stat-row"><span class="ms-label">ADR H1 2025 &middot; Phuket (GuestMetrix / ZuZu)</span><span class="ms-val" style="color:var(--gold);">&#3647;5,652 (+7.8% YoY)</span></div>
+      <div class="market-stat-row"><span class="ms-label">Phuket OCC H1 2025 (ZuZu Hospitality 2026)</span><span class="ms-val" style="color:var(--teal-2);">79.5% &middot; Jan Peak 91.8%</span></div>
+      <div class="market-stat-row"><span class="ms-label">Full Year OCC 2025 (Knight Frank / Nation TH)</span><span class="ms-val" style="color:var(--teal-2);">78&ndash;80% &middot; Q4 85%+</span></div>
+      <div class="market-stat-row"><span class="ms-label">Luxury Segment ADR Premium (C9 / GuestMetrix)</span><span class="ms-val" style="color:var(--green);">+37.3% vs market avg</span></div>
+      <div class="market-stat-row"><span class="ms-label">Luxury RevPAR Premium</span><span class="ms-val" style="color:var(--green);">+31.7% vs 2019 benchmark</span></div>
+      <div class="market-stat-row"><span class="ms-label">Phuket Passenger Arrivals &middot; 2025</span><span class="ms-val" style="color:var(--teal-2);">8.8M &middot; Russia #1 Source</span></div>
+      <div class="market-stat-row"><span class="ms-label">Phuket Int&rsquo;l Airport Pax &middot; 2025</span><span class="ms-val" style="color:var(--teal-2);">17.4M &middot; +39% above capacity</span></div>
+      <div class="market-stat-row"><span class="ms-label">Airport Phase II Expansion Target (C9)</span><span class="ms-val" style="color:var(--teal-2);">+44% capacity by 2030</span></div>
+      <div class="market-stat-row"><span class="ms-label">Phuket Land Appreciation &middot; 20yr Average (AREA)</span><span class="ms-val" style="color:var(--green);">+10.7% p.a. &middot; 7.47&times; total</span></div>
+      <div class="market-stat-row"><span class="ms-label">Patong Land Market Peak (AREA 2024)</span><span class="ms-val" style="color:var(--gold);">&#3647;350M/Rai &middot; Highest Thailand</span></div>
+      <div class="teal-callout">
+        <span class="gc-label">C9 Hotelworks March 2026 &middot; Phuket Market Commentary</span>
+        <span class="gc-text">&ldquo;ADR rose 5% despite a 6% decline in occupancy. Luxury and midscale segments continue to lead growth. Phuket&rsquo;s airport handled approximately 17.4M passengers in 2025, exceeding designed capacity. Phase II development expected by 2030 will increase capacity by approximately 44%. Tourism sources are diversifying with Russia leading, followed by significant growth from India and South Korea.&rdquo; Strategy shift confirmed: Rate &gt; Volume &mdash; Phuket luxury is the most compelling sub-market in Thailand for rate-driven yield.</span>
+      </div>
+    </div>
+    <div class="card teal">
+      <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--teal-2);margin-bottom:16px;">5 Structural Demand Drivers</div>
+      <div style="margin-bottom:16px;"><div style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:5px;">01 &middot; KATHU&ndash;PATONG EXPRESSWAY (CONFIRMED)</div><div style="font-size:11px;color:var(--slate-2);line-height:1.6;">&#3647;10.96B tunnel &middot; 3.98km &middot; Cabinet Aug 2025 &middot; EXAT Design &amp; Build &middot; Land expropriated &#3647;5.75B &middot; Site cleared Sept 2025 &middot; Construction 2026 &middot; Open 2029&ndash;30. Subject sits at Kathu terminus on Hwy 4029. Even with Nov 2025 scope revision (2-lane, DLT, toll-free), project remains active. This is confirmed infrastructure, not speculation.</div></div>
+      <div style="margin-bottom:16px;"><div style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:5px;">02 &middot; AIRPORT AT 139% CAPACITY</div><div style="font-size:11px;color:var(--slate-2);line-height:1.6;">17.4M passengers in 2025 vs ~12.5M design capacity. Phase II expansion (+44% by 2030) confirmed by C9 Hotelworks. Proposed Andaman International Airport (Phang Nga) adds further gateway capacity. Structural demand overflow is permanent, not cyclical.</div></div>
+      <div style="margin-bottom:16px;"><div style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:5px;">03 &middot; LUXURY MARKET TRANSFORMATION</div><div style="font-size:11px;color:var(--slate-2);line-height:1.6;">InterContinental Kamala launched &#3647;2.5B branded residences in 2025 (2 Michelin Keys). Andara commands &#3647;20,000&ndash;35,000 ADR. Luxury segment is +37.3% above Phuket average ADR &mdash; and +31.7% above 2019 benchmark. The Kathu&ndash;Kamala corridor is becoming Phuket&rsquo;s luxury spine, with this site positioned precisely at the entry point.</div></div>
+      <div style="margin-bottom:16px;"><div style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:5px;">04 &middot; MEDICAL WELLNESS TOURISM SURGE</div><div style="font-size:11px;color:var(--slate-2);line-height:1.6;">Bumrungrad International Hospital (new, Phuket), Bangkok Hospital Phuket, and Phuket International Hospital position the island as SEA&rsquo;s premier health hub. Wellness accommodation commands &#3647;12,000&ndash;18,000/night &mdash; 2&ndash;3&times; standard hotel ADR. BOI incentives include land ownership rights for qualifying wellness projects.</div></div>
+      <div style="margin-bottom:0;"><div style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:5px;">05 &middot; RATE &gt; VOLUME STRATEGY SHIFT</div><div style="font-size:11px;color:var(--slate-2);line-height:1.6;">ZuZu/C9 2026 confirm Phuket hoteliers are pivoting to yield-over-fill. Incoming supply (20 hotels, 4,216 keys, 2025&ndash;28) is concentrated in upscale/upper-midscale chains &mdash; not boutique sea-view hillside resort, which is the market segment this site targets. Limited developable hillside land in Patong is a structural supply constraint.</div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- 07 REPLACEMENT COST -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">07</span><span class="sh-title">Land Value &amp; Development Cost Analysis</span><div class="sh-line"></div></div>
+  <div class="repcost-grid">
+    <div class="card">
+      <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;">Scenario B &middot; Luxury Resort Cost Build-up</div>
+      <div class="cost-bar-label"><span class="cbl-name">Land Acquisition</span><span class="cbl-val">&#3647;70MB &middot; 21%</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:21%;background:linear-gradient(90deg,var(--gold),var(--gold-bright));"></div></div>
+      <div class="cost-bar-label"><span class="cbl-name">Construction (40&ndash;55 keys &middot; &#3647;40&ndash;50k/sqm)</span><span class="cbl-val">&#3647;140&ndash;180MB &middot; 52%</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:53%;background:linear-gradient(90deg,var(--teal-2),#1A9896);"></div></div>
+      <div class="cost-bar-label"><span class="cbl-name">FF&amp;OS&amp;E (Luxury Grade)</span><span class="cbl-val">&#3647;30&ndash;40MB &middot; 11%</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:11%;background:linear-gradient(90deg,var(--green),#5BC98A);"></div></div>
+      <div class="cost-bar-label"><span class="cbl-name">Soft Costs (Design &middot; Legal &middot; Brand &middot; Pre-Open)</span><span class="cbl-val">&#3647;20&ndash;30MB &middot; 8%</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:8%;background:linear-gradient(90deg,#A07030,#C9A84C);"></div></div>
+      <div class="cost-bar-label"><span class="cbl-name">Contingency (10%)</span><span class="cbl-val">&#3647;20&ndash;25MB &middot; 8%</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:8%;background:rgba(122,147,173,0.6);"></div></div>
+      <div style="border-top:1px solid var(--border);margin:16px 0;"></div>
+      <div class="cost-bar-label"><span class="cbl-name" style="font-weight:700;color:var(--white);">TOTAL DEVELOPMENT COST</span><span class="cbl-val" style="color:var(--gold);">&#3647;280&ndash;340MB</span></div>
+      <div class="bar-track" style="height:12px;"><div class="bar-fill" style="width:100%;background:linear-gradient(90deg,var(--gold),var(--gold-bright));"></div></div>
+      <div class="cost-bar-label" style="margin-top:12px;"><span class="cbl-name" style="color:var(--green);font-weight:700;">GDV / Exit (10&ndash;12&times; EBITDA &middot; Yr 6&ndash;7)</span><span class="cbl-val" style="color:var(--green);">&#3647;380&ndash;500MB</span></div>
+      <div class="bar-track" style="height:12px;"><div class="bar-fill" style="width:100%;background:linear-gradient(90deg,var(--green),#5BC98A);"></div></div>
+      <div class="green-callout">
+        <span class="gc-label">Development Margin Thesis</span>
+        <span class="gc-text">At &#3647;280&ndash;340MB total cost and &#3647;380&ndash;500MB institutional exit, Scenario B yields &#3647;100&ndash;180MB gross development profit &mdash; a 30&ndash;53% margin. InterContinental Residences Kamala launched at &#3647;2.5B for 111 units (&#3647;22.5MB/key) in 2025, confirming the exit multiple a well-executed hillside sea-view resort commands in this corridor.</span>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="margin-bottom:20px;">
+        <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">Land Value Matrix &middot; Patong Sub-Market</div>
+        <div class="swipe-hint" style="display:block;">&#8592; Swipe &#8594;</div>
+        <div class="table-scroll table-scroll--compact">
+          <table>
+            <thead><tr><th>Benchmark</th><th>&#3647;/Rai</th><th>&#3647;/Sqm</th><th>vs. Subject</th></tr></thead>
+            <tbody>
+              <tr><td class="gold">Subject (Asking)</td><td class="gold">&#3647;19.4MB</td><td class="gold">&#3647;12,019</td><td class="gold">&mdash;</td></tr>
+              <tr><td>Patong Hillside (non-view)</td><td>&#3647;45MB</td><td>&#3647;28,125</td><td class="green">Subject &minus;57%</td></tr>
+              <tr><td>Patong Mid (road-front hillside)</td><td>&#3647;80MB</td><td>&#3647;50,000</td><td class="green">Subject &minus;76%</td></tr>
+              <tr><td>Patong Peak (beachfront &middot; AREA 2024)</td><td>&#3647;350MB</td><td>&#3647;218,750</td><td class="lime">Subject &minus;94%</td></tr>
+              <tr><td>Kamala Hillside (comparable zone)</td><td>&#3647;50&ndash;100MB</td><td>&#3647;31&ndash;63k</td><td class="green">Subject &minus;61&ndash;81%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card green">
+        <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--green);margin-bottom:16px;">Expressway Land Value Uplift Projection</div>
+        <div class="rbar-header"><span class="rbar-label">Acquisition 2026 (Subject)</span><span class="rbar-val" style="color:var(--gold);">&#3647;19.4M/Rai</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:20%;background:linear-gradient(90deg,var(--gold),var(--gold-bright));"></div></div>
+        <div class="rbar-header"><span class="rbar-label">Pre-Expressway Opens (2027&ndash;28)</span><span class="rbar-val" style="color:var(--teal-2);">&#3647;28&ndash;38M/Rai</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:37%;background:linear-gradient(90deg,var(--teal-2),#25B0AD);"></div></div>
+        <div class="rbar-header"><span class="rbar-label">Expressway Opens (2029&ndash;30)</span><span class="rbar-val" style="color:var(--green);">&#3647;45&ndash;65M/Rai</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:63%;background:linear-gradient(90deg,var(--green),#5BC98A);"></div></div>
+        <div class="rbar-header"><span class="rbar-label">Stabilised Post-Open (2031)</span><span class="rbar-val" style="color:var(--green);font-weight:800;">&#3647;65&ndash;90M/Rai</span></div>
+        <div class="bar-track" style="height:10px;"><div class="bar-fill" style="width:90%;background:linear-gradient(90deg,var(--gold),#5BC98A);"></div></div>
+        <div class="gold-callout">
+          <span class="gc-label">Floor Return &mdash; Land Bank Alone</span>
+          <span class="gc-text">Buying at &#3647;70MB (&#3647;19.4M/Rai) and selling at &#3647;65&ndash;90M/Rai (2031) implies &#3647;170&ndash;235MB total exit &mdash; a 2.4&ndash;3.4&times; MOIC with zero construction execution risk. The Kathu terminus is not a peripheral location &mdash; it is the on-ramp to Patong Beach itself. This is the absolute floor of the investment thesis.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- 08 FINANCIAL PROJECTIONS -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">08</span><span class="sh-title">Financial Projections &middot; Scenario B (Luxury Resort)</span><div class="sh-line"></div></div>
+  <div class="swipe-hint" style="display:block;">&#8592; Swipe to see full table &#8594;</div>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Phase / Scenario</th><th>ADR (&#3647;)</th><th>OCC %</th><th>RevPAR (&#3647;)</th><th>Rooms Rev (&#3647;MB)</th><th>Total Rev (&#3647;MB)</th><th>GOP Margin</th><th>GOP (&#3647;MB)</th><th>NOI (&#3647;MB)</th></tr></thead>
+      <tbody>
+        <tr><td class="white">Pre-Open / Land Hold</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td class="gold">&#3647;70MB asset</td></tr>
+        <tr><td class="white">Year 1&ndash;2 (Construction)</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td style="color:var(--slate);">CapEx Phase</td></tr>
+        <tr><td class="teal">Base Case &middot; Year 3 (Ramp)</td><td class="teal">&#3647;5,500</td><td class="teal">62%</td><td class="teal">&#3647;3,410</td><td class="teal">&#3647;54.6MB</td><td class="teal">&#3647;67MB</td><td class="teal">38%</td><td class="teal">&#3647;25.5MB</td><td class="teal">&#3647;18&ndash;22MB</td></tr>
+        <tr><td class="green">Upside &middot; Year 5 (Stabilised)</td><td class="green">&#3647;7,500</td><td class="green">72%</td><td class="green">&#3647;5,400</td><td class="green">&#3647;86.4MB</td><td class="green">&#3647;106MB</td><td class="green">45%</td><td class="green">&#3647;47.7MB</td><td class="green">&#3647;36&ndash;42MB</td></tr>
+        <tr><td class="gold">Peak &middot; Year 7 (Post-Expressway)</td><td class="gold">&#3647;9,500</td><td class="gold">76%</td><td class="gold">&#3647;7,220</td><td class="gold">&#3647;115.5MB</td><td class="gold">&#3647;142MB</td><td class="gold">48%</td><td class="gold">&#3647;68.2MB</td><td class="gold">&#3647;52&ndash;58MB</td></tr>
+        <tr><td style="color:var(--slate);">Phuket Market Ref (2025)</td><td style="color:var(--slate);">+5% YoY</td><td style="color:var(--slate);">79.5% H1</td><td style="color:var(--slate);">ADR-driven</td><td style="color:var(--slate);">Market Ref</td><td style="color:var(--slate);">&mdash;</td><td style="color:var(--slate);">&mdash;</td><td style="color:var(--slate);">&mdash;</td><td style="color:var(--slate);">C9/ZuZu 2026</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="9">Based on 50-key development. Phuket market reference: Full year 2025 OCC 78&ndash;80%, H1 2025 OCC 79.5%, Jan peak 91.8% (ZuZu Hospitality Feb 2026). ADR +5% YoY (C9 Hotelworks March 2026). GOP benchmarked to Phuket boutique resort peers. NOI = GOP less property tax, insurance, management fees (5&ndash;8%), FF&amp;E reserve (4%). Year 7 reflects expressway-driven ADR uplift consistent with luxury segment&rsquo;s +37.3% premium over market average (C9 2026).</td></tr></tfoot>
+    </table>
+  </div>
+  <div style="margin-top:28px;">
+    <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:18px;">RevPAR Progression &middot; Subject vs. Market Benchmarks</div>
+    <div class="bar-label-row"><span class="bar-name">Phuket Market H1 2025 &middot; OCC 79.5% (ZuZu 2026)</span><span class="bar-val" style="color:var(--teal-2);">Reference ADR &#3647;5,652</span></div>
+    <div class="bar-track"><div class="bar-fill" style="width:50%;background:linear-gradient(90deg,var(--teal-2),#25B0AD);"></div></div>
+    <div class="bar-label-row"><span class="bar-name">Subject Year 3 Base Case (Ramp-Up)</span><span class="bar-val" style="color:var(--white);">RevPAR &#3647;3,410</span></div>
+    <div class="bar-track"><div class="bar-fill" style="width:37%;background:linear-gradient(90deg,var(--slate),var(--slate-2));"></div></div>
+    <div class="bar-label-row"><span class="bar-name">Subject Year 5 Stabilised</span><span class="bar-val" style="color:var(--green);">RevPAR &#3647;5,400</span></div>
+    <div class="bar-track"><div class="bar-fill" style="width:59%;background:linear-gradient(90deg,var(--green),#5BC98A);"></div></div>
+    <div class="bar-label-row"><span class="bar-name">Subject Year 7 Peak (Post-Expressway)</span><span class="bar-val" style="color:var(--gold);">RevPAR &#3647;7,220</span></div>
+    <div class="bar-track"><div class="bar-fill" style="width:79%;background:linear-gradient(90deg,var(--gold),var(--gold-bright));"></div></div>
+    <div class="bar-label-row"><span class="bar-name">Kamala Luxury Comp (InterContinental / Andara)</span><span class="bar-val" style="color:#B8E04A;">RevPAR &#3647;10,000&ndash;14,000</span></div>
+    <div class="bar-track"><div class="bar-fill" style="width:100%;background:linear-gradient(90deg,#B8E04A,#5BC98A);"></div></div>
+  </div>
+  <p style="font-size:9.5px;color:var(--slate);margin-top:12px;line-height:1.7;">Luxury segment ADR premium of +37.3% over Phuket market average (C9 Hotelworks 2026) supports Year 7 RevPAR target. Year 7 RevPAR of &#3647;7,220 implies a 27% premium over the H1 2025 market ADR of &#3647;5,652 &mdash; structurally aligned with verified luxury premium data and expressway-driven demand uplift.</p>
+</div>
+</div>
+
+<!-- 09 EXIT STRATEGY -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">09</span><span class="sh-title">Exit Strategy Roadmap</span><div class="sh-line"></div></div>
+  <div class="exit-grid">
+    <div class="card">
+      <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;">Development &amp; Exit Timeline</div>
+      <div class="timeline">
+        <div class="tl-step">
+          <div class="tl-dot active"></div>
+          <span class="tl-year">Year 1 &middot; 2026</span>
+          <span class="tl-title">Acquisition &amp; Pre-Development</span>
+          <p class="tl-desc">Land at &#3647;70MB. NS3K &rarr; Chanote upgrade (60&ndash;90 days). Appoint Thai law firm. Commission architect + technical advisor. BOI application (wellness path). Official FAR/OSR assessment. Expressway construction commences simultaneously &mdash; first land value rerating signal.</p>
+        </div>
+        <div class="tl-step">
+          <div class="tl-dot"></div>
+          <span class="tl-year">Year 1&ndash;2 &middot; 2026&ndash;2027</span>
+          <span class="tl-title">Design, Permits &amp; Brand Selection</span>
+          <p class="tl-desc">Architectural design. EIA if &gt;79 rooms. Building permit. Brand/operator agreement. CapEx drawdown begins. Optional Year 2 land exit for 30&ndash;50% uplift (Scenario A early exit). Expressway visible on-ground progress drives first market rerating.</p>
+        </div>
+        <div class="tl-step">
+          <div class="tl-dot"></div>
+          <span class="tl-year">Year 2&ndash;4 &middot; 2027&ndash;2029</span>
+          <span class="tl-title">Construction &amp; Pre-Opening</span>
+          <p class="tl-desc">Resort construction. Pre-opening team assembly. Soft launch Year 3. Expressway opens 2029&ndash;30 &mdash; permanent ADR uplift catalyst activated. RevPAR ramp: &#3647;3,410 (Year 3 ramp) &rarr; &#3647;5,400 (Year 5 stabilised).</p>
+        </div>
+        <div class="tl-step">
+          <div class="tl-dot"></div>
+          <span class="tl-year">Year 4&ndash;5 &middot; 2029&ndash;2030</span>
+          <span class="tl-title">Stabilisation</span>
+          <p class="tl-desc">RevPAR stabilises at &#3647;5,400+. GOP margin &gt;44%. DSCR &gt;1.3&times; enables refinancing. Post-expressway ADR premium fully priced in. 24 months of stabilised P&amp;L achieves institutional-grade operating track record required for APAC fund exit.</p>
+        </div>
+        <div class="tl-step">
+          <div class="tl-dot pulse"></div>
+          <span class="tl-year">Year 5&ndash;7 &middot; 2030&ndash;2032</span>
+          <span class="tl-title">Exit &mdash; Select Optimal Path A/B/C/D/E</span>
+          <p class="tl-desc">Stabilised NOI &#3647;36&ndash;58MB/yr at 10&ndash;14&times; EBITDA implies &#3647;380&ndash;812MB exit range. Select based on market conditions, achieved NOI, and investor mandate. REIT path available post-2030 on stabilised track record.</p>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="margin-bottom:20px;">
+        <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">Exit Value Scenarios</div>
+        <div class="swipe-hint" style="display:block;">&#8592; Swipe &#8594;</div>
+        <div class="table-scroll table-scroll--compact">
+          <table>
+            <thead><tr><th>Exit Path</th><th>Multiple</th><th>Exit Value</th><th>IRR</th></tr></thead>
+            <tbody>
+              <tr><td class="white">A &middot; Land Only (2029)<br><small style="color:var(--slate);font-size:9px;">Sell to developer post-expwy</small></td><td class="teal">&mdash;</td><td class="gold">&#3647;140&ndash;200MB</td><td class="green">22&ndash;26%</td></tr>
+              <tr><td class="white">B &middot; Strategic Asset Sale<br><small style="color:var(--slate);font-size:9px;">APAC fund / family office</small></td><td class="teal">10&times;</td><td class="gold">&#3647;360&ndash;420MB</td><td class="green">24&ndash;27%</td></tr>
+              <tr><td class="white">C &middot; Brand Operator Buy-Out<br><small style="color:var(--slate);font-size:9px;">Flag acquires stabilised asset</small></td><td class="teal">12&times;</td><td class="gold">&#3647;432&ndash;504MB</td><td class="lime">26&ndash;30%</td></tr>
+              <tr><td class="white">D &middot; Branded Residences Conv.<br><small style="color:var(--slate);font-size:9px;">Hotel &rarr; villa sell-down</small></td><td class="gold">GDV</td><td class="lime">&#3647;400&ndash;550MB</td><td class="lime">28&ndash;34%</td></tr>
+              <tr><td class="white">E &middot; REIT / IPO Listing<br><small style="color:var(--slate);font-size:9px;">Thailand REIT or SGX</small></td><td class="teal">14&times;</td><td class="lime">&#3647;504&ndash;812MB</td><td class="lime">30&ndash;35%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="gold-callout">
+          <span class="gc-label">Floor Return &mdash; Land Bank Alone</span>
+          <span class="gc-text">Land-only sale post-expressway (2029) at &#3647;38&ndash;55M/Rai implies &#3647;140&ndash;200MB total proceeds &mdash; a 2.0&ndash;2.9&times; MOIC with zero construction execution risk. This is the investment floor, not the target.</span>
+        </div>
+      </div>
+      <div class="card teal">
+        <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--teal-2);margin-bottom:14px;">APAC Institutional Appetite &middot; 2026</div>
+        <div class="apac-stat-row"><span class="as-label">Phuket Classification &middot; Knight Frank</span><span class="as-val">Tier 1 APAC Hotel Market</span></div>
+        <div class="apac-stat-row"><span class="as-label">Cap Rate Range (Phuket Luxury Hotels)</span><span class="as-val">7&ndash;9% (2025)</span></div>
+        <div class="apac-stat-row"><span class="as-label">JLL Thailand Hotel Investment (2025)</span><span class="as-val">&#3647;13B normalised volume</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- 10 RISK MATRIX -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">10</span><span class="sh-title">Risk Matrix</span><div class="sh-line"></div></div>
+  <div class="card">
+    <div class="swipe-hint" style="display:block;">&#8592; Swipe to view full table &#8594;</div>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Risk Factor</th><th>Severity</th><th>Probability</th><th>Mitigant</th><th>Residual</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="white">Expressway Delay / Scope Change</td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td>Cabinet approval Aug 2025. &#3647;10.96B budget finalised. Land expropriated + site cleared Sept 2025. Nov 2025 scope revision (2-lane tunnel, DLT transfer, toll-free) is a design simplification, not cancellation. Phuket MP vocal about urgency. Even without expressway, three operating resort neighbours validate micro-location demand independently of infrastructure timeline.</td>
+            <td><span class="risk-low">LOW</span></td>
+          </tr>
+          <tr>
+            <td class="white">Title Risk (NS3K vs Chanote)</td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td><span class="risk-low">LOW</span></td>
+            <td>NS3K (No. 8336, Vol. 84&#3585;, Page 36) is fully legal, transactable, and mortgageable. Chanote upgrade is a standard 60&ndash;90 day Department of Lands process. Engage specialist Thai land law firm (Tilleke &amp; Gibbins, Siam Premier, Nair &amp; Co.) for pre-acquisition title due diligence.</td>
+            <td><span class="risk-low">LOW</span></td>
+          </tr>
+          <tr>
+            <td class="white">Zoning / FAR Development Limit</td>
+            <td><span class="risk-high">HIGH</span></td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td>Low Rise Commercial zoning imposes FAR constraints. Commission official FAR/OSR assessment from licensed Thai architect before acquisition. Boutique 40&ndash;55 key hillside villa typology is most likely to fit within zoning parameters. BOI promotion for qualifying hospitality/wellness projects may supersede standard FAR limits and grant land ownership rights.</td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+          </tr>
+          <tr>
+            <td class="white">Chinese Arrival Decline</td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td><span class="risk-high">HIGH</span></td>
+            <td>C9 Hotelworks March 2026 confirms Chinese arrivals declined in 2025, offset by Russia, India, South Korea, Israel growth. Phuket arrivals reached 8.8M despite Chinese decline. Luxury and wellness (Scenarios B/C/D) are less Chinese-dependent. C9 notes Chinese recovery expected gradually from 2026.</td>
+            <td><span class="risk-low">LOW</span></td>
+          </tr>
+          <tr>
+            <td class="white">Construction Cost Overrun</td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td>10% contingency built into all development scenarios. GMP (Guaranteed Maximum Price) contract with reputable Thai contractor. Independent QS and project monitoring throughout. &#3647;40&ndash;50k/sqm construction cost assumption is in line with current Phuket luxury resort benchmarks (2025/26).</td>
+            <td><span class="risk-low">LOW</span></td>
+          </tr>
+          <tr>
+            <td class="white">Foreign Ownership Restrictions</td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td><span class="risk-low">LOW</span></td>
+            <td>Three well-established structure options: (a) Thai company (&#8805;51% Thai shareholders), (b) BOI promotion land ownership grant for qualifying hospitality/wellness, (c) registered 30+30+30 leasehold. All standard in Phuket&rsquo;s foreign investment market. Specialist Thai legal counsel required; not a blocking issue.</td>
+            <td><span class="risk-low">LOW</span></td>
+          </tr>
+          <tr>
+            <td class="white">Phuket Competitive Supply Increase</td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td>ZuZu/C9 2026 confirm 20 hotels (4,216 keys) entering 2025&ndash;28, primarily upscale/upper-midscale chains. Boutique 40&ndash;55 key sea-view hillside resort is NOT competed for by large-brand chain operators. Limited developable hillside land in Patong is a structural supply constraint. Expressway adjacency and sea views are irreplicable differentiators.</td>
+            <td><span class="risk-low">LOW</span></td>
+          </tr>
+          <tr>
+            <td class="white">Tourism Demand Cyclicality</td>
+            <td><span class="risk-medium">MEDIUM</span></td>
+            <td><span class="risk-low">LOW</span></td>
+            <td>Phuket at 8.8M arrivals, airport at 139% capacity, and OCC at 79.5% H1 2025 signals structural excess demand over supply. Source market diversification (Russia, India, South Korea, Europe, Australia) reduces single-country event risk. Land bank exit (Scenario A) exits before long-cycle risk materialises. Luxury/wellness segments show lower cyclicality than mass market.</td>
+            <td><span class="risk-low">LOW</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- 11 GUEST SENTIMENT -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">11</span><span class="sh-title">Market &amp; Neighbour Sentiment Analysis</span><div class="sh-line"></div></div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-bottom:32px;">
+    <div class="review-card">
+      <div style="color:var(--gold);margin-bottom:8px;font-size:13px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p style="font-family:'Libre Baskerville',serif;font-style:italic;font-size:11.5px;color:var(--slate-2);line-height:1.65;margin-bottom:10px;">&ldquo;Amazing stay. Staff is very polite and courteous. The shuttle to Patong Beach is convenient. The hillside views are genuinely stunning &mdash; sea and mountains together. Would return.&rdquo;</p>
+      <div style="font-size:9px;color:var(--slate);letter-spacing:1px;">TripAdvisor &middot; Wyndham Sea Pearl Resort Phuket &middot; 2025</div>
+    </div>
+    <div class="review-card">
+      <div style="color:var(--gold);margin-bottom:8px;font-size:13px;">&#9733;&#9733;&#9733;&#9734;&#9734;</div>
+      <p style="font-family:'Libre Baskerville',serif;font-style:italic;font-size:11.5px;color:var(--slate-2);line-height:1.65;margin-bottom:10px;">&ldquo;Fantastic exterior and 8 pools, but maintenance is well below expectations. Not up to standard for a resort claiming 5-star. Service inconsistency is the main gap.&rdquo;</p>
+      <div style="font-size:9px;color:var(--slate);letter-spacing:1px;">TripAdvisor &middot; Wyndham Sea Pearl Resort Phuket &middot; 2024</div>
+    </div>
+    <div class="review-card">
+      <div style="color:var(--gold);margin-bottom:8px;font-size:13px;">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+      <p style="font-family:'Libre Baskerville',serif;font-style:italic;font-size:11.5px;color:var(--slate-2);line-height:1.65;margin-bottom:10px;">&ldquo;Spacious suite with pool access, modern furniture. Great option for families &mdash; 8 pools. Hilltop setting gives incredible views. Restaurant is expensive relative to quality delivered.&rdquo;</p>
+      <div style="font-size:9px;color:var(--slate);letter-spacing:1px;">Booking.com &middot; Wyndham Sea Pearl Resort Phuket &middot; 2025</div>
+    </div>
+    <div class="review-card">
+      <div style="color:var(--gold);margin-bottom:8px;font-size:13px;">&#9733;&#9733;&#9733;&#9734;&#9734;</div>
+      <p style="font-family:'Libre Baskerville',serif;font-style:italic;font-size:11.5px;color:var(--slate-2);line-height:1.65;margin-bottom:10px;">&ldquo;The sea and mountain view from the hillside is world-class. The location tells you exactly why three hotels chose this ridge. Service needs to match the setting.&rdquo;</p>
+      <div style="font-size:9px;color:var(--slate);letter-spacing:1px;">TripAdvisor &middot; Wyndham Sea Pearl Resort Phuket &middot; 2025</div>
+    </div>
+    <div class="review-card">
+      <div style="color:var(--gold);margin-bottom:8px;font-size:13px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p style="font-family:'Libre Baskerville',serif;font-style:italic;font-size:11.5px;color:var(--slate-2);line-height:1.65;margin-bottom:10px;">&ldquo;ADR rose 5% despite a 6% decline in occupancy. Luxury and midscale segments continue to lead growth. Phuket&rsquo;s airport handled approximately 17.4M passengers in 2025, exceeding designed capacity.&rdquo;</p>
+      <div style="font-size:9px;color:var(--slate);letter-spacing:1px;">C9 Hotelworks &middot; Phuket Hotel &amp; Tourism Market Update &middot; March 2026</div>
+    </div>
+    <div class="review-card">
+      <div style="color:var(--gold);margin-bottom:8px;font-size:13px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p style="font-family:'Libre Baskerville',serif;font-style:italic;font-size:11.5px;color:var(--slate-2);line-height:1.65;margin-bottom:10px;">&ldquo;Occupancy in H1 2025 averaged 79.5%, with January reaching a peak of 91.8%. Clear strategic shift: Rate &gt; Volume. Luxury segment outperforming with ADR +37.3% above market average.&rdquo;</p>
+      <div style="font-size:9px;color:var(--slate);letter-spacing:1px;">ZuZu Hospitality Thailand Market Intelligence &middot; February 2026</div>
+    </div>
+  </div>
+  <div class="sentiment-grid">
+    <div class="card">
+      <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">Sub-Market Sentiment Scores</div>
+      <div style="margin-bottom:14px;"><div class="sbr-header"><span class="sbr-label">Location Appeal (Hillside &middot; Sea View &middot; Hwy Access)</span><span class="sbr-score">9.2 / 10</span></div><div class="sbr-track"><div class="sbr-fill" style="width:92%;"></div></div></div>
+      <div style="margin-bottom:14px;"><div class="sbr-header"><span class="sbr-label">Infrastructure Improvement Outlook (Expressway)</span><span class="sbr-score">9.5 / 10</span></div><div class="sbr-track"><div class="sbr-fill" style="width:95%;"></div></div></div>
+      <div style="margin-bottom:14px;"><div class="sbr-header"><span class="sbr-label">Land Value Growth Confidence (20yr track record)</span><span class="sbr-score">9.0 / 10</span></div><div class="sbr-track"><div class="sbr-fill" style="width:90%;"></div></div></div>
+      <div style="margin-bottom:14px;"><div class="sbr-header"><span class="sbr-label">Boutique Resort Development Potential</span><span class="sbr-score">8.5 / 10</span></div><div class="sbr-track"><div class="sbr-fill" style="width:85%;"></div></div></div>
+      <div style="margin-bottom:14px;"><div class="sbr-header"><span class="sbr-label">Tourism Demand Sustainability (Phuket 2026)</span><span class="sbr-score">8.2 / 10</span></div><div class="sbr-track"><div class="sbr-fill" style="width:82%;"></div></div></div>
+      <div style="margin-bottom:0;"><div class="sbr-header"><span class="sbr-label">Entry Price vs. Market (94% below Patong peak)</span><span class="sbr-score">9.8 / 10</span></div><div class="sbr-track"><div class="sbr-fill" style="width:98%;"></div></div></div>
+    </div>
+    <div class="card teal">
+      <div style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--teal-2);margin-bottom:16px;">Investment Thesis Alignment</div>
+      <p style="font-size:12px;color:var(--slate-2);line-height:1.75;margin-bottom:14px;">The Wyndham Sea Pearl next door &mdash; 242 keys, 8 pools, 16 acres &mdash; commands &#3647;4,200&ndash;5,500 ADR despite consistent guest feedback citing maintenance gaps and service inconsistency. This is the most powerful market signal at the micro-location: guests are paying upper-scale rates but not receiving upper-scale delivery. A boutique 40&ndash;55 key resort on adjacent land, executing at genuine 4&#9733;+ quality with authentic sea-view positioning, would command a 30&ndash;60% ADR premium over the Wyndham while operating at a fraction of its management complexity.</p>
+      <p style="font-size:12px;color:var(--slate-2);line-height:1.75;margin-bottom:14px;">ZuZu and C9 Hotelworks confirm 2026 is a Rate &gt; Volume market: Phuket hoteliers who prioritise yield over fill will outperform. A boutique hillside resort at 40&ndash;55 keys executing at &#3647;7,000&ndash;8,500 ADR generates superior NOI yield to 200 keys at &#3647;4,500 ADR &mdash; at a fraction of the staffing cost. This is the optimal model for this site.</p>
+      <p style="font-size:12px;color:var(--slate-2);line-height:1.75;">The Kathu&ndash;Patong Expressway then acts as the permanent rate accelerant &mdash; structurally repositioning the Kathu side from &ldquo;too far from Patong&rdquo; to &ldquo;the front door to Patong.&rdquo; The investor acquiring this site in 2026 is buying the expressway discount before it is priced in. That window closes when construction completes in 2029.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- 12 DEAL BOX -->
+<div class="section">
+<div class="container">
+  <div class="section-header"><span class="sh-num">12</span><span class="sh-title">Why This Asset</span><div class="sh-line"></div></div>
+  <div class="deal-box">
+    <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),var(--gold-bright),var(--gold),transparent);border-radius:3px 3px 0 0;"></div>
+    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(18px,3vw,28px);color:var(--slate-2);margin-bottom:20px;font-weight:300;">A structurally discounted gateway to Phuket&rsquo;s highest-value tourism corridor &mdash; with a &#3647;10.96 billion expressway catalyst already in ground-clearing, three operating resort neighbours as micro-location proof, and four distinct paths to 22&ndash;30% IRR.</p>
+    <div style="font-family:'Cormorant Garamond',serif;font-size:clamp(44px,8vw,72px);font-weight:700;color:var(--gold);line-height:1;margin-bottom:8px;">&#3647;70,000,000</div>
+    <div style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--slate);margin-bottom:32px;">Thai Baht &middot; Freehold NS3K &middot; 5,824 Sqm &middot; 75m Frontage &middot; Patong Hillside &middot; Sea &amp; Mountain View</div>
+    <div style="height:1px;background:linear-gradient(90deg,transparent,var(--border),transparent);margin-bottom:32px;"></div>
+    <div style="max-width:820px;margin:0 auto;text-align:left;">
+      <p style="font-size:12px;color:var(--slate-2);line-height:1.8;margin-bottom:16px;">This freehold NS3K parcel &mdash; 3-2-56 Rai of hillside land with commanding sea and mountain views &mdash; sits at the Kathu terminus of the Kathu&ndash;Patong Expressway. Cabinet approved, &#3647;10.96B budgeted, land expropriated and site cleared by September 2025. Construction commences 2026. Opening 2029&ndash;30. The expressway reduces Kathu-to-Patong travel to under 5 minutes. Every recorded Thai expressway opening has seen adjacent land values double to triple within 3&ndash;5 years of completion. At &#3647;19.4M/Rai, the entry price is 57&ndash;94% below every recorded Patong land comparable. This discount is a structural pricing anomaly &mdash; created by the land&rsquo;s current hillside designation before expressway reclassification. The investor who buys at &#3647;70MB in 2026 is buying before the rerating event is priced in.</p>
+      <p style="font-size:12px;color:var(--slate-2);line-height:1.8;margin-bottom:16px;">The three established resort operations bordering this site &mdash; Wyndham Sea Pearl (north, 242 keys), AtEase Phuket Patong (west boundary), and Sky View Resort (south) &mdash; are the most compelling validation available. Three independent institutional investors, three separate investment decisions, all converging within 500 metres of this exact plot. The market has voted. The sub-market works. The asset is positioned to capture what all three comp hotels achieve partially but none executing to full potential: genuine 4&ndash;5&#9733; boutique delivery with authentic sea-view positioning, sub-5-minute expressway access to Patong, and optimal 40&ndash;55 key scale for the Rate &gt; Volume era.</p>
+      <p style="font-size:12px;color:var(--slate-2);line-height:1.8;">Phuket in 2026 is a Rate &gt; Volume market. Luxury hotels command a +37.3% ADR premium. Airport at 139% capacity. Arrivals 8.8M in 2025 with Phase II expansion (+44%) targeted by 2030. This is not a market in recovery &mdash; it is a market structurally constrained by supply in the face of permanently rising demand. The investor acquiring this site today is buying the lowest absolute entry point in the sub-market, with the most powerful infrastructure catalyst in Phuket&rsquo;s 40-year tourism history about to permanently reprice the corridor.</p>
+    </div>
+    <div class="pill-grid">
+      <span class="pill">Freehold NS3K Tenure</span>
+      <span class="pill">Sea &amp; Mountain Views</span>
+      <span class="pill">75m Hwy 4029 Frontage</span>
+      <span class="pill">Expressway Terminus 2029</span>
+      <span class="pill">&#3647;19.4M/Rai Entry Price</span>
+      <span class="pill">4 Development Paths</span>
+      <span class="pill">BOI Eligible (Wellness)</span>
+      <span class="pill">NS3K &rarr; Chanote Path</span>
+      <span class="pill">3 Operating Resort Neighbours</span>
+      <span class="pill">22&ndash;30% Target IRR</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- 13 CONTACT FOOTER -->
+<div class="contact-footer">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div style="font-size:8px;letter-spacing:3px;text-transform:uppercase;color:var(--slate);margin-bottom:10px;font-weight:600;">Primary Contact</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--white);margin-bottom:4px;">Monthon Mahakijdumrongnukul</div>
+        <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">Investment Advisory Director &middot; Joe Collection</div>
+        <div style="font-size:12px;color:var(--slate-2);line-height:2.4;">
+          <div>&#128222; <a href="tel:+66806578387" style="color:var(--slate-2);text-decoration:none;">+66 80-657-8387</a></div>
+          <div>&#9993; <a href="mailto:joecollection.m@gmail.com" style="color:var(--gold);text-decoration:none;">joecollection.m@gmail.com</a></div>
+          <div style="color:var(--slate);font-size:10px;margin-top:8px;">joecollection.github.io/joecollection-portfolio</div>
+        </div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--slate);margin-bottom:16px;font-weight:600;">Available For</div>
+        <div style="display:flex;flex-direction:column;gap:10px;align-items:center;">
+          <div style="background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.25);border-radius:2px;padding:10px 20px;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);">Site Inspection (By Appointment)</div>
+          <div style="background:rgba(37,145,142,0.08);border:1px solid rgba(37,145,142,0.25);border-radius:2px;padding:10px 20px;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--teal-2);">Financial Model Deep Dive</div>
+          <div style="background:rgba(61,171,114,0.08);border:1px solid rgba(61,171,114,0.25);border-radius:2px;padding:10px 20px;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--green);">NDA &amp; Full Due Diligence Pack</div>
+        </div>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-size:8px;letter-spacing:3px;text-transform:uppercase;color:var(--slate);margin-bottom:8px;font-weight:600;">Presented by</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3.5vw,32px);font-weight:600;color:var(--gold);letter-spacing:4px;text-transform:uppercase;line-height:1;margin-bottom:6px;">Joe Collection</div>
+        <div style="font-size:8px;letter-spacing:3px;text-transform:uppercase;color:var(--slate);margin-bottom:16px;">Investment Advisory &middot; Thailand</div>
+        <div style="height:1px;background:linear-gradient(90deg,transparent,var(--border));margin-bottom:12px;"></div>
+        <div style="font-size:10px;color:var(--slate-2);line-height:1.8;">Premium hotel &amp; land acquisition<br>advisory across Thailand&rsquo;s<br>key hospitality markets</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 14 DISCLAIMER -->
+<div class="disclaimer">
+  <p>
+    <strong style="color:var(--gold);letter-spacing:1px;font-size:9px;">STRICTLY CONFIDENTIAL &mdash; FOR QUALIFIED INVESTORS ONLY</strong><br><br>
+    This investor memorandum has been prepared by Joe Collection for informational and discussion purposes only and is intended solely for the named recipient. It does not constitute an offer, solicitation, or recommendation to buy or sell any asset, security, or investment. All financial projections, IRR estimates, MOIC calculations, development cost estimates, and scenario modelling contained herein are forward-looking statements based on market data and assumptions available at the time of preparation (June 2026) and are subject to material change without notice. Actual results may differ materially from those projected. Land values, construction costs, ADR benchmarks, RevPAR data, and market intelligence sourced from: C9 Hotelworks Phuket Hotel &amp; Tourism Market Update (March 2026); ZuZu Hospitality Thailand Market Intelligence Report (February 2026); AREA Thailand Land Market Survey 2024; Knight Frank Thailand Hotel Market 1H 2025; Nation Thailand Hotel Performance H2 2025 and Full Year 2025; JLL Thailand Hotel Investment Annual 2025; GuestMetrix Phuket ADR/RevPAR Data 2025/2026; Dot Property and Thailand-Property listing databases. Expressway data sourced from: The Thaiger (July 2025, September 2025, November 2025); The Phuket News (September 2025, November 2025); Nation Thailand (October 2025); Thailand Construction &amp; Engineering Sector News; EXAT official public communications and Cabinet announcements. Title information sourced from the subject Nor Sor 3 Kor No. 8336, Volume 84&#3585;, Page 36. Joe Collection is not a registered real estate broker, investment adviser, or regulated financial services provider. All parties are strongly recommended to conduct independent legal, financial, technical, and title due diligence before making any investment decision. Foreign nationals and entities considering land acquisition in Thailand are advised to seek specialist legal counsel regarding applicable ownership structures, restrictions, and regulations. BOI incentives are subject to application approval and do not constitute a guaranteed right. Data as at June 2026.
+  </p>
+</div>
+
+
+<script>
+// Robust marquee & ticker using JS translate for max browser compat
+(function(){
+  function initScroller(trackEl, speed) {
+    if (!trackEl) return;
+    // Find the inner scrolling div
+    var inner = trackEl.querySelector('.marquee-inner, .ticker-inner');
+    if (!inner) return;
+    // Remove CSS animation — we use JS instead
+    inner.style.animation = 'none';
+    inner.style.webkitAnimation = 'none';
+    inner.style.transform = 'translateX(0)';
+    var pos = 0;
+    var paused = false;
+    var halfWidth = 0;
+
+    function getHalf() {
+      // Half the scrollWidth is the loop point
+      return inner.scrollWidth / 2;
+    }
+
+    trackEl.addEventListener('mouseenter', function(){ paused = true; });
+    trackEl.addEventListener('mouseleave', function(){ paused = false; });
+
+    var last = null;
+    function step(ts) {
+      if (!last) last = ts;
+      var dt = ts - last;
+      last = ts;
+      if (!paused) {
+        halfWidth = getHalf();
+        pos -= speed * dt / 1000;
+        if (halfWidth > 0 && pos <= -halfWidth) {
+          pos += halfWidth;
+        }
+        inner.style.transform = 'translateX(' + pos + 'px)';
+      }
+      requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  document.addEventListener('DOMContentLoaded', function(){
+    // Marquee: ~120px/s
+    initScroller(document.querySelector('.marquee-strip'), 80);
+    // Ticker: ~100px/s
+    initScroller(document.querySelector('.ticker-strip'), 90);
+  });
+})();
+</script>
+
+</body>
+</html>
